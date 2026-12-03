@@ -25,3 +25,8 @@ RuleBook 是一本写给普通人的印尼法律口袋指南。被交警拦下�
 现在就把 RuleBook 装进手机，需要时随手就能查。
 
 faishal.id 应用家族成员之一。
+免责声明与官方来源：
+RuleBook 为独立应用，不代表任何政府机构，亦无任何官方隶属关系。所有法规参考均源自印度尼西亚共和国政府官方门户网站：
+• JDIH BPK RI: https://peraturan.bpk.go.id
+• JDIH Kemenkumham RI: https://jdih.kemenkumham.go.id
+• JDIH Mahkamah Agung RI: https://jdih.mahkamahagung.go.id

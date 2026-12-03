@@ -1,0 +1,2 @@
+• Added clickable official government source links (.go.id) and disclaimer in Settings.
+• Improved layout alignment, card proportions, and large font scale (1.3x) readability.
