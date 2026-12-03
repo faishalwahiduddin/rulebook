@@ -26,5 +26,5 @@ Bagian dari keluarga aplikasi faishal.id.
 Penyangkalan & Sumber Resmi:
 RuleBook adalah aplikasi independen yang tidak berafiliasi dengan, disponsori oleh, atau mewakili lembaga pemerintah mana pun. Seluruh rujukan peraturan bersumber dari portal resmi pemerintah Republik Indonesia:
 • JDIH BPK RI: https://peraturan.bpk.go.id
-• JDIH Kemenkumham RI: https://jdih.kemenkumham.go.id
+• JDIH Kemenkum RI: https://jdih.kemenkum.go.id
 • JDIH Mahkamah Agung RI: https://jdih.mahkamahagung.go.id

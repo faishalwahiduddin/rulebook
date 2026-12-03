@@ -370,7 +370,7 @@ class SettingsScreen extends ConsumerWidget {
               children: [
                 for (final source in const [
                   ('JDIH BPK RI', 'https://peraturan.bpk.go.id'),
-                  ('JDIH Kemenkumham RI', 'https://jdih.kemenkumham.go.id'),
+                  ('JDIH Kemenkum RI', 'https://jdih.kemenkum.go.id'),
                   ('JDIH Mahkamah Agung RI', 'https://jdih.mahkamahagung.go.id'),
                 ])
                   InkWell(

@@ -28,5 +28,5 @@ faishal.id アプリファミリーの一つです。
 免責事項と公式情報源：
 RuleBook は独立したアプリであり、いかなる政府機関とも提携・代表関係にありません。法令の参照元はインドネシア共和国政府の公式ポータルに基づいています：
 • JDIH BPK RI: https://peraturan.bpk.go.id
-• JDIH Kemenkumham RI: https://jdih.kemenkumham.go.id
+• JDIH Kemenkum RI: https://jdih.kemenkum.go.id
 • JDIH Mahkamah Agung RI: https://jdih.mahkamahagung.go.id

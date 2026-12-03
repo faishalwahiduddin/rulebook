@@ -28,5 +28,5 @@ faishal.id 应用家族成员之一。
 免责声明与官方来源：
 RuleBook 为独立应用，不代表任何政府机构，亦无任何官方隶属关系。所有法规参考均源自印度尼西亚共和国政府官方门户网站：
 • JDIH BPK RI: https://peraturan.bpk.go.id
-• JDIH Kemenkumham RI: https://jdih.kemenkumham.go.id
+• JDIH Kemenkum RI: https://jdih.kemenkum.go.id
 • JDIH Mahkamah Agung RI: https://jdih.mahkamahagung.go.id
