@@ -634,5 +634,31 @@
   "licenseBadgeText": "Personal & Non-Profit",
   "@licenseBadgeText": {
     "description": "Badge text of the usage license card"
-  }
+  },
+  "cyberTitlePencemaran": "Pencemaran Nama Baik / Menyerang Kehormatan",
+  "cyberRefPencemaran": "UU No. 1 Tahun 2024 Pasal 27A jo. Pasal 45 ayat (4)",
+  "cyberDescPencemaran": "Menyerang kehormatan atau nama baik orang lain dengan menuduhkan suatu hal melalui sistem elektronik dengan maksud diketahui umum.",
+  "cyberExemptPencemaran": "Dikecualikan dan TIDAK DIPIDANA jika dilakukan demi kepentingan umum atau terpaksa membela diri.",
+  "cyberGuidePencemaran": "Kritik terhadap kebijakan publik atau kinerja instansi BUKAN delik pidana. Delik aduan absolut (hanya korban perseorangan langsung yang bisa melapor).",
+  "cyberTitlePemerasan": "Pemerasan / Pengancaman Siber",
+  "cyberRefPemerasan": "UU No. 1 Tahun 2024 Pasal 27B jo. Pasal 45 ayat (10)",
+  "cyberDescPemerasan": "Mengancam pencemaran atau pembukaan rahasia agar korban memberikan barang/uang atau membuat pengakuan utang.",
+  "cyberGuidePemerasan": "Sering terjadi pada kasus pinjol ilegal atau doxxing foto pribadi. Segera tangkap layar (screenshot) sebagai bukti hukum primer.",
+  "cyberTitleHoaksOnar": "Penyebaran Berita Bohong yang Memicu Keonaran",
+  "cyberRefHoaksOnar": "UU No. 1 Tahun 2024 Pasal 28 ayat (3) jo. Pasal 45A ayat (3)",
+  "cyberDescHoaksOnar": "Menyiarkan informasi bohong yang mengakibatkan kerusuhan fisik atau keonaran di masyarakat luas.",
+  "cyberGuideHoaksOnar": "Bukan delik aduan, aparat penegak hukum dapat langsung memproses. Saring sebelum sharing dan periksa cekfakta resmi.",
+  "cyberTitlePenipuanKonsumen": "Berita Bohong Merugikan Konsumen (Penipuan Online)",
+  "cyberRefPenipuanKonsumen": "UU No. 1 Tahun 2024 Pasal 28 ayat (1) jo. Pasal 45A ayat (1)",
+  "cyberDescPenipuanKonsumen": "Menyebarkan informasi bohong dalam transaksi elektronik yang mengakibatkan kerugian materiil konsumen.",
+  "cyberGuidePenipuanKonsumen": "Mencakup penipuan toko online palsu, phishing perbankan, dan manipulasi promo dagang digital.",
+  "cyberTitleJualBeliData": "Memperjualbelikan Data Pribadi Secara Ilegal",
+  "cyberRefJualBeliData": "UU No. 27 Tahun 2022 (UU PDP) Pasal 65 ayat (2) jo. Pasal 67 ayat (2)",
+  "cyberDescJualBeliData": "Memperoleh, mengumpulkan, atau memperjualbelikan data pribadi yang bukan miliknya secara melawan hukum.",
+  "cyberGuideJualBeliData": "Berlaku bagi broker data, telemarketer ilegal, atau oknum yang membocorkan database nasabah/konsumen.",
+  "cyberTitleIllegalAccess": "Akses Ilegal / Peretasan Akun & Sistem (Hacking)",
+  "cyberRefIllegalAccess": "UU No. 11/2008 jo. UU 1/2024 Pasal 30 jo. Pasal 46",
+  "cyberDescIllegalAccess": "Mengakses sistem atau akun orang lain tanpa hak dengan cara menerobos atau melanggar pengamanan sandi/OTP.",
+  "cyberExemptIllegalAccess": "Kecuali ethical hacker dengan izin tertulis resmi pengelola sistem.",
+  "cyberGuideIllegalAccess": "Membajak akun WhatsApp, media sosial, atau email orang lain tergolong pidana peretasan akses ilegal."
 }

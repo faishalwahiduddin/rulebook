@@ -1688,4 +1688,89 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get licenseBadgeText => '個人・非営利';
+
+  @override
+  String get cyberTitlePencemaran => '名誉毀損・侮辱';
+
+  @override
+  String get cyberRefPencemaran => '2024年法律第1号 第27A条・第45条(4)';
+
+  @override
+  String get cyberDescPencemaran => '電子システムを通じて公然と事実を摘示し、他人の名誉や信用を毀損する行為。';
+
+  @override
+  String get cyberExemptPencemaran => '公益目的またはやむを得ない正当防衛の場合は免責され、処罰されません。';
+
+  @override
+  String get cyberGuidePencemaran =>
+      '公共政策や行政機関の業務に対する批判は刑事罰の対象外です。親告罪（被害者本人のみが告訴可能）。';
+
+  @override
+  String get cyberTitlePemerasan => 'サイバー恐喝・脅迫';
+
+  @override
+  String get cyberRefPemerasan => '2024年法律第1号 第27B条・第45条(10)';
+
+  @override
+  String get cyberDescPemerasan => '名誉毀損や秘密の暴露をちらつかせて脅迫し、金品の交付や債務承認を行わせる行為。';
+
+  @override
+  String get cyberGuidePemerasan =>
+      '違法オンライン融資や個人写真の晒し（ドキシング）で多発しています。一次証拠として直ちにスクリーンショットを保存してください。';
+
+  @override
+  String get cyberTitleHoaksOnar => '社会混乱を招く虚偽情報の拡散';
+
+  @override
+  String get cyberRefHoaksOnar => '2024年法律第1号 第28条(3)・第45A条(3)';
+
+  @override
+  String get cyberDescHoaksOnar => '物理的な暴動や広範な社会混乱を引き起こす虚偽の情報を流布する行為。';
+
+  @override
+  String get cyberGuideHoaksOnar =>
+      '非親告罪であり、捜査機関が直接立件できます。共有前に公式ファクトチェックで確認してください。';
+
+  @override
+  String get cyberTitlePenipuanKonsumen => '消費者に損害を与える虚偽情報（オンライン詐欺）';
+
+  @override
+  String get cyberRefPenipuanKonsumen => '2024年法律第1号 第28条(1)・第45A条(1)';
+
+  @override
+  String get cyberDescPenipuanKonsumen => '電子商取引において虚偽の情報を拡散し、消費者に財産的損害を与える行為。';
+
+  @override
+  String get cyberGuidePenipuanKonsumen =>
+      '偽ECサイト詐欺、銀行フィッシング、デジタル商取引プロモーションの不正操作などが含まれます。';
+
+  @override
+  String get cyberTitleJualBeliData => '個人データの違法な売買';
+
+  @override
+  String get cyberRefJualBeliData => '2022年法律第27号（PDP法）第65条(2)・第67条(2)';
+
+  @override
+  String get cyberDescJualBeliData => '他人の個人データを違法に取得・収集・売買する行為。';
+
+  @override
+  String get cyberGuideJualBeliData =>
+      'データブローカー、違法テレマーケター、顧客データベースを漏洩させる者に適用されます。';
+
+  @override
+  String get cyberTitleIllegalAccess => '不正アクセス・アカウント／システム乗っ取り';
+
+  @override
+  String get cyberRefIllegalAccess => '2008年法律第11号・2024年法律第1号 第30条・第46条';
+
+  @override
+  String get cyberDescIllegalAccess =>
+      'パスワードやOTP保護を突破・侵害して、権限なく他人のシステムやアカウントにアクセスする行為。';
+
+  @override
+  String get cyberExemptIllegalAccess => 'システム管理者から公式の書面許可を得たエシカルハッカーを除きます。';
+
+  @override
+  String get cyberGuideIllegalAccess =>
+      '他人のWhatsApp、SNS、メールアカウントを乗っ取る行為は不正アクセス罪に該当します。';
 }

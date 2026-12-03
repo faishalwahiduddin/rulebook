@@ -1822,4 +1822,105 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get licenseBadgeText => 'Personal y Sin Fines de Lucro';
+
+  @override
+  String get cyberTitlePencemaran => 'Difamación / Ataque al honor';
+
+  @override
+  String get cyberRefPencemaran =>
+      'Ley N.º 1 de 2024 Art. 27A junto con Art. 45(4)';
+
+  @override
+  String get cyberDescPencemaran =>
+      'Atacar el honor o la reputación de otra persona acusándola de algo a través de un sistema electrónico con intención de difusión pública.';
+
+  @override
+  String get cyberExemptPencemaran =>
+      'Exento y NO PUNIBLE si se realiza por interés público o por legítima defensa necesaria.';
+
+  @override
+  String get cyberGuidePencemaran =>
+      'La crítica a políticas públicas o al desempeño institucional NO es delito penal. Delito de querella absoluta (solo la víctima directa puede denunciar).';
+
+  @override
+  String get cyberTitlePemerasan => 'Extorsión / Amenaza cibernética';
+
+  @override
+  String get cyberRefPemerasan =>
+      'Ley N.º 1 de 2024 Art. 27B junto con Art. 45(10)';
+
+  @override
+  String get cyberDescPemerasan =>
+      'Amenazar con difamación o revelación de secretos para que la víctima entregue bienes/dinero o firme un reconocimiento de deuda.';
+
+  @override
+  String get cyberGuidePemerasan =>
+      'Frecuente en préstamos ilegales o doxxing de fotos personales. Toma capturas de pantalla de inmediato como prueba legal primaria.';
+
+  @override
+  String get cyberTitleHoaksOnar =>
+      'Difusión de bulos que provocan desorden público';
+
+  @override
+  String get cyberRefHoaksOnar =>
+      'Ley N.º 1 de 2024 Art. 28(3) junto con Art. 45A(3)';
+
+  @override
+  String get cyberDescHoaksOnar =>
+      'Difundir información falsa que provoque disturbios físicos o desorden público en la sociedad.';
+
+  @override
+  String get cyberGuideHoaksOnar =>
+      'No es delito de querella; las autoridades pueden actuar de oficio. Verifica antes de compartir y consulta verificadores oficiales.';
+
+  @override
+  String get cyberTitlePenipuanKonsumen =>
+      'Información falsa que perjudica a consumidores (Fraude en línea)';
+
+  @override
+  String get cyberRefPenipuanKonsumen =>
+      'Ley N.º 1 de 2024 Art. 28(1) junto con Art. 45A(1)';
+
+  @override
+  String get cyberDescPenipuanKonsumen =>
+      'Difundir información falsa en transacciones electrónicas que cause pérdidas materiales a los consumidores.';
+
+  @override
+  String get cyberGuidePenipuanKonsumen =>
+      'Incluye estafas de tiendas en línea falsas, phishing bancario y manipulación de promociones comerciales digitales.';
+
+  @override
+  String get cyberTitleJualBeliData => 'Compraventa ilegal de datos personales';
+
+  @override
+  String get cyberRefJualBeliData =>
+      'Ley N.º 27 de 2022 (Ley PDP) Art. 65(2) junto con Art. 67(2)';
+
+  @override
+  String get cyberDescJualBeliData =>
+      'Obtener, recopilar o comprar y vender ilícitamente datos personales que no pertenecen al autor.';
+
+  @override
+  String get cyberGuideJualBeliData =>
+      'Aplica a corredores de datos, teleoperadores ilegales o personas que filtren bases de datos de clientes.';
+
+  @override
+  String get cyberTitleIllegalAccess =>
+      'Acceso ilegal / Hackeo de cuentas y sistemas';
+
+  @override
+  String get cyberRefIllegalAccess =>
+      'Ley N.º 11/2008 junto con Ley 1/2024 Art. 30 y Art. 46';
+
+  @override
+  String get cyberDescIllegalAccess =>
+      'Acceder al sistema o cuenta de otra persona sin autorización vulnerando o eludiendo contraseñas o códigos OTP.';
+
+  @override
+  String get cyberExemptIllegalAccess =>
+      'Salvo hackers éticos con autorización escrita oficial del operador del sistema.';
+
+  @override
+  String get cyberGuideIllegalAccess =>
+      'Secuestrar la cuenta de WhatsApp, redes sociales o correo electrónico de otra persona constituye delito de acceso ilegal.';
 }

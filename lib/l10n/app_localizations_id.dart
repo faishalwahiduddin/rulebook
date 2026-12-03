@@ -1790,4 +1790,107 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get licenseBadgeText => 'Personal & Non-Profit';
+
+  @override
+  String get cyberTitlePencemaran =>
+      'Pencemaran Nama Baik / Menyerang Kehormatan';
+
+  @override
+  String get cyberRefPencemaran =>
+      'UU No. 1 Tahun 2024 Pasal 27A jo. Pasal 45 ayat (4)';
+
+  @override
+  String get cyberDescPencemaran =>
+      'Menyerang kehormatan atau nama baik orang lain dengan menuduhkan suatu hal melalui sistem elektronik dengan maksud diketahui umum.';
+
+  @override
+  String get cyberExemptPencemaran =>
+      'Dikecualikan dan TIDAK DIPIDANA jika dilakukan demi kepentingan umum atau terpaksa membela diri.';
+
+  @override
+  String get cyberGuidePencemaran =>
+      'Kritik terhadap kebijakan publik atau kinerja instansi BUKAN delik pidana. Delik aduan absolut (hanya korban perseorangan langsung yang bisa melapor).';
+
+  @override
+  String get cyberTitlePemerasan => 'Pemerasan / Pengancaman Siber';
+
+  @override
+  String get cyberRefPemerasan =>
+      'UU No. 1 Tahun 2024 Pasal 27B jo. Pasal 45 ayat (10)';
+
+  @override
+  String get cyberDescPemerasan =>
+      'Mengancam pencemaran atau pembukaan rahasia agar korban memberikan barang/uang atau membuat pengakuan utang.';
+
+  @override
+  String get cyberGuidePemerasan =>
+      'Sering terjadi pada kasus pinjol ilegal atau doxxing foto pribadi. Segera tangkap layar (screenshot) sebagai bukti hukum primer.';
+
+  @override
+  String get cyberTitleHoaksOnar =>
+      'Penyebaran Berita Bohong yang Memicu Keonaran';
+
+  @override
+  String get cyberRefHoaksOnar =>
+      'UU No. 1 Tahun 2024 Pasal 28 ayat (3) jo. Pasal 45A ayat (3)';
+
+  @override
+  String get cyberDescHoaksOnar =>
+      'Menyiarkan informasi bohong yang mengakibatkan kerusuhan fisik atau keonaran di masyarakat luas.';
+
+  @override
+  String get cyberGuideHoaksOnar =>
+      'Bukan delik aduan, aparat penegak hukum dapat langsung memproses. Saring sebelum sharing dan periksa cekfakta resmi.';
+
+  @override
+  String get cyberTitlePenipuanKonsumen =>
+      'Berita Bohong Merugikan Konsumen (Penipuan Online)';
+
+  @override
+  String get cyberRefPenipuanKonsumen =>
+      'UU No. 1 Tahun 2024 Pasal 28 ayat (1) jo. Pasal 45A ayat (1)';
+
+  @override
+  String get cyberDescPenipuanKonsumen =>
+      'Menyebarkan informasi bohong dalam transaksi elektronik yang mengakibatkan kerugian materiil konsumen.';
+
+  @override
+  String get cyberGuidePenipuanKonsumen =>
+      'Mencakup penipuan toko online palsu, phishing perbankan, dan manipulasi promo dagang digital.';
+
+  @override
+  String get cyberTitleJualBeliData =>
+      'Memperjualbelikan Data Pribadi Secara Ilegal';
+
+  @override
+  String get cyberRefJualBeliData =>
+      'UU No. 27 Tahun 2022 (UU PDP) Pasal 65 ayat (2) jo. Pasal 67 ayat (2)';
+
+  @override
+  String get cyberDescJualBeliData =>
+      'Memperoleh, mengumpulkan, atau memperjualbelikan data pribadi yang bukan miliknya secara melawan hukum.';
+
+  @override
+  String get cyberGuideJualBeliData =>
+      'Berlaku bagi broker data, telemarketer ilegal, atau oknum yang membocorkan database nasabah/konsumen.';
+
+  @override
+  String get cyberTitleIllegalAccess =>
+      'Akses Ilegal / Peretasan Akun & Sistem (Hacking)';
+
+  @override
+  String get cyberRefIllegalAccess =>
+      'UU No. 11/2008 jo. UU 1/2024 Pasal 30 jo. Pasal 46';
+
+  @override
+  String get cyberDescIllegalAccess =>
+      'Mengakses sistem atau akun orang lain tanpa hak dengan cara menerobos atau melanggar pengamanan sandi/OTP.';
+
+  @override
+  String get cyberExemptIllegalAccess =>
+      'Kecuali ethical hacker dengan izin tertulis resmi pengelola sistem.';
+
+  @override
+  String get cyberGuideIllegalAccess =>
+      'Membajak akun WhatsApp, media sosial, atau email orang lain tergolong pidana peretasan akses ilegal.';
 }

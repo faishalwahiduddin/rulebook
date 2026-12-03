@@ -1108,7 +1108,7 @@ class _CyberPenaltyTab extends StatelessWidget {
                     children: [
                       Expanded(
                         child: Text(
-                          item.title,
+                          item.localizedTitle(l10n),
                           style: theme.textTheme.titleSmall,
                         ),
                       ),
@@ -1123,7 +1123,7 @@ class _CyberPenaltyTab extends StatelessWidget {
                   ),
                   const SizedBox(height: 6),
                   Text(
-                    item.articleReference,
+                    item.localizedArticleReference(l10n),
                     style: theme.textTheme.labelSmall?.copyWith(
                       color: c.textMuted,
                       fontWeight: FontWeight.w600,
@@ -1131,7 +1131,7 @@ class _CyberPenaltyTab extends StatelessWidget {
                   ),
                   const SizedBox(height: AppSpacing.md),
                   Text(
-                    item.description,
+                    item.localizedDescription(l10n),
                     style: theme.textTheme.bodySmall?.copyWith(
                       color: c.textSecondary,
                       height: 1.5,
@@ -1176,7 +1176,7 @@ class _CyberPenaltyTab extends StatelessWidget {
                             const SizedBox(width: 8),
                             Expanded(
                               child: Text(
-                                '${l10n.legalTips}: ${item.guidance}',
+                                '${l10n.legalTips}: ${item.localizedGuidance(l10n)}',
                                 style: theme.textTheme.bodySmall?.copyWith(
                                   color: c.textSecondary,
                                   height: 1.45,
@@ -1185,9 +1185,7 @@ class _CyberPenaltyTab extends StatelessWidget {
                             ),
                           ],
                         ),
-                        if (item.publicDefenseExemption.isNotEmpty &&
-                            !item.publicDefenseExemption
-                                .startsWith('Tidak')) ...[
+                        if (item.hasPublicDefenseExemption) ...[
                           const SizedBox(height: 8),
                           Row(
                             crossAxisAlignment: CrossAxisAlignment.start,
@@ -1197,7 +1195,7 @@ class _CyberPenaltyTab extends StatelessWidget {
                               const SizedBox(width: 8),
                               Expanded(
                                 child: Text(
-                                  '${l10n.defenseExemption}: ${item.publicDefenseExemption}',
+                                  '${l10n.defenseExemption}: ${item.localizedPublicDefenseExemption(l10n)}',
                                   style: theme.textTheme.bodySmall?.copyWith(
                                     color: c.success,
                                     height: 1.45,

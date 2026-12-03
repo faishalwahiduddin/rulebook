@@ -1643,4 +1643,85 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get licenseBadgeText => '个人与非营利';
+
+  @override
+  String get cyberTitlePencemaran => '诽谤 / 侵害名誉';
+
+  @override
+  String get cyberRefPencemaran => '2024年第1号法律 第27A条 结合 第45条第(4)款';
+
+  @override
+  String get cyberDescPencemaran => '通过电子系统捏造或指控他人某事以图公开传播，从而侵害他人名誉或声誉。';
+
+  @override
+  String get cyberExemptPencemaran => '若出于公共利益或迫不得已的自卫，则予以免责且不予刑事处罚。';
+
+  @override
+  String get cyberGuidePencemaran =>
+      '对公共政策或机构履职的批评不属于刑事犯罪。属绝对告诉乃论罪（仅直接受害人本人可报案）。';
+
+  @override
+  String get cyberTitlePemerasan => '网络敲诈 / 威胁勒索';
+
+  @override
+  String get cyberRefPemerasan => '2024年第1号法律 第27B条 结合 第45条第(10)款';
+
+  @override
+  String get cyberDescPemerasan => '以诽谤或曝光隐私相威胁，迫使受害人交付财物或签署债务承认书。';
+
+  @override
+  String get cyberGuidePemerasan =>
+      '常见于非法网贷或个人照片人肉曝光（doxxing）案件。请立即截图保存作为首要法律证据。';
+
+  @override
+  String get cyberTitleHoaksOnar => '散布引发社会动荡的虚假信息';
+
+  @override
+  String get cyberRefHoaksOnar => '2024年第1号法律 第28条第(3)款 结合 第45A条第(3)款';
+
+  @override
+  String get cyberDescHoaksOnar => '传播导致社会上发生肢体骚乱或广泛秩序混乱的虚假信息。';
+
+  @override
+  String get cyberGuideHoaksOnar => '非告诉乃论罪，执法机关可直接立案处理。转发前请先核实并查阅官方事实核查渠道。';
+
+  @override
+  String get cyberTitlePenipuanKonsumen => '损害消费者利益的虚假信息（网络诈骗）';
+
+  @override
+  String get cyberRefPenipuanKonsumen => '2024年第1号法律 第28条第(1)款 结合 第45A条第(1)款';
+
+  @override
+  String get cyberDescPenipuanKonsumen => '在电子交易中散布虚假信息，致使消费者遭受财产损失。';
+
+  @override
+  String get cyberGuidePenipuanKonsumen => '涵盖虚假网店诈骗、银行钓鱼以及数字商业促销欺诈等行为。';
+
+  @override
+  String get cyberTitleJualBeliData => '非法买卖个人数据';
+
+  @override
+  String get cyberRefJualBeliData =>
+      '2022年第27号法律（个人数据保护法）第65条第(2)款 结合 第67条第(2)款';
+
+  @override
+  String get cyberDescJualBeliData => '违法获取、收集或买卖不属于自己的个人数据。';
+
+  @override
+  String get cyberGuideJualBeliData => '适用于数据经纪商、非法电话营销人员或泄露客户/消费者数据库的不法分子。';
+
+  @override
+  String get cyberTitleIllegalAccess => '非法入侵 / 盗号与系统黑客攻击';
+
+  @override
+  String get cyberRefIllegalAccess => '2008年第11号法律 结合 2024年第1号法律 第30条与第46条';
+
+  @override
+  String get cyberDescIllegalAccess => '未经授权通过突破或绕过密码/OTP安全防护，非法访问他人系统或账户。';
+
+  @override
+  String get cyberExemptIllegalAccess => '获得系统运营方正式书面授权的白帽/道德黑客除外。';
+
+  @override
+  String get cyberGuideIllegalAccess => '盗取他人 WhatsApp、社交媒体或电子邮件账户属于非法入侵犯罪。';
 }

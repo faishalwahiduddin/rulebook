@@ -1,3 +1,4 @@
+import '../ui/mascot_scene_box.dart';
 import 'package:flutter/material.dart';
 import '../theme/app_colors.dart';
 import '../theme/app_icons.dart';
@@ -187,16 +188,26 @@ class AppEmptyState extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Container(
-              width: 64,
-              height: 64,
-              decoration: BoxDecoration(
-                color: c.surfaceSunken,
-                shape: BoxShape.circle,
-                border: Border.all(color: c.border),
+            MascotSceneBox(
+              size: 108,
+              accentColor: c.textMuted,
+              mascot: Image.asset(
+                'assets/mascot/pose-empty.png',
+                width: 92,
+                height: 92,
+                fit: BoxFit.contain,
+                errorBuilder: (context, error, stackTrace) => Container(
+                  width: 64,
+                  height: 64,
+                  decoration: BoxDecoration(
+                    color: c.surfaceSunken,
+                    shape: BoxShape.circle,
+                    border: Border.all(color: c.border),
+                  ),
+                  alignment: Alignment.center,
+                  child: AppIcon(icon, size: 26, color: c.textMuted),
+                ),
               ),
-              alignment: Alignment.center,
-              child: AppIcon(icon, size: 26, color: c.textMuted),
             ),
             const SizedBox(height: AppSpacing.lg),
             Text(

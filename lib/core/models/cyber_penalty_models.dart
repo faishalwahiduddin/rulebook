@@ -1,3 +1,5 @@
+import '../../l10n/app_localizations.dart';
+
 class CyberPenaltyItem {
   final String id;
   final String title;
@@ -20,6 +22,55 @@ class CyberPenaltyItem {
     required this.publicDefenseExemption,
     required this.guidance,
   });
+
+  bool get hasPublicDefenseExemption =>
+      id == 'ite_pencemaran' || id == 'ite_illegal_access';
+
+  String localizedTitle(AppLocalizations l10n) => switch (id) {
+        'ite_pencemaran' => l10n.cyberTitlePencemaran,
+        'ite_pemerasan' => l10n.cyberTitlePemerasan,
+        'ite_hoaks_onar' => l10n.cyberTitleHoaksOnar,
+        'ite_penipuan_konsumen' => l10n.cyberTitlePenipuanKonsumen,
+        'pdp_jual_beli_data' => l10n.cyberTitleJualBeliData,
+        'ite_illegal_access' => l10n.cyberTitleIllegalAccess,
+        _ => title,
+      };
+
+  String localizedArticleReference(AppLocalizations l10n) => switch (id) {
+        'ite_pencemaran' => l10n.cyberRefPencemaran,
+        'ite_pemerasan' => l10n.cyberRefPemerasan,
+        'ite_hoaks_onar' => l10n.cyberRefHoaksOnar,
+        'ite_penipuan_konsumen' => l10n.cyberRefPenipuanKonsumen,
+        'pdp_jual_beli_data' => l10n.cyberRefJualBeliData,
+        'ite_illegal_access' => l10n.cyberRefIllegalAccess,
+        _ => articleReference,
+      };
+
+  String localizedDescription(AppLocalizations l10n) => switch (id) {
+        'ite_pencemaran' => l10n.cyberDescPencemaran,
+        'ite_pemerasan' => l10n.cyberDescPemerasan,
+        'ite_hoaks_onar' => l10n.cyberDescHoaksOnar,
+        'ite_penipuan_konsumen' => l10n.cyberDescPenipuanKonsumen,
+        'pdp_jual_beli_data' => l10n.cyberDescJualBeliData,
+        'ite_illegal_access' => l10n.cyberDescIllegalAccess,
+        _ => description,
+      };
+
+  String localizedPublicDefenseExemption(AppLocalizations l10n) => switch (id) {
+        'ite_pencemaran' => l10n.cyberExemptPencemaran,
+        'ite_illegal_access' => l10n.cyberExemptIllegalAccess,
+        _ => publicDefenseExemption,
+      };
+
+  String localizedGuidance(AppLocalizations l10n) => switch (id) {
+        'ite_pencemaran' => l10n.cyberGuidePencemaran,
+        'ite_pemerasan' => l10n.cyberGuidePemerasan,
+        'ite_hoaks_onar' => l10n.cyberGuideHoaksOnar,
+        'ite_penipuan_konsumen' => l10n.cyberGuidePenipuanKonsumen,
+        'pdp_jual_beli_data' => l10n.cyberGuideJualBeliData,
+        'ite_illegal_access' => l10n.cyberGuideIllegalAccess,
+        _ => guidance,
+      };
 }
 
 class CyberPenaltyDatabase {

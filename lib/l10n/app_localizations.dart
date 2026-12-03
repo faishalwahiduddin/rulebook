@@ -3167,6 +3167,162 @@ abstract class AppLocalizations {
   /// In id, this message translates to:
   /// **'Personal & Non-Profit'**
   String get licenseBadgeText;
+
+  /// No description provided for @cyberTitlePencemaran.
+  ///
+  /// In id, this message translates to:
+  /// **'Pencemaran Nama Baik / Menyerang Kehormatan'**
+  String get cyberTitlePencemaran;
+
+  /// No description provided for @cyberRefPencemaran.
+  ///
+  /// In id, this message translates to:
+  /// **'UU No. 1 Tahun 2024 Pasal 27A jo. Pasal 45 ayat (4)'**
+  String get cyberRefPencemaran;
+
+  /// No description provided for @cyberDescPencemaran.
+  ///
+  /// In id, this message translates to:
+  /// **'Menyerang kehormatan atau nama baik orang lain dengan menuduhkan suatu hal melalui sistem elektronik dengan maksud diketahui umum.'**
+  String get cyberDescPencemaran;
+
+  /// No description provided for @cyberExemptPencemaran.
+  ///
+  /// In id, this message translates to:
+  /// **'Dikecualikan dan TIDAK DIPIDANA jika dilakukan demi kepentingan umum atau terpaksa membela diri.'**
+  String get cyberExemptPencemaran;
+
+  /// No description provided for @cyberGuidePencemaran.
+  ///
+  /// In id, this message translates to:
+  /// **'Kritik terhadap kebijakan publik atau kinerja instansi BUKAN delik pidana. Delik aduan absolut (hanya korban perseorangan langsung yang bisa melapor).'**
+  String get cyberGuidePencemaran;
+
+  /// No description provided for @cyberTitlePemerasan.
+  ///
+  /// In id, this message translates to:
+  /// **'Pemerasan / Pengancaman Siber'**
+  String get cyberTitlePemerasan;
+
+  /// No description provided for @cyberRefPemerasan.
+  ///
+  /// In id, this message translates to:
+  /// **'UU No. 1 Tahun 2024 Pasal 27B jo. Pasal 45 ayat (10)'**
+  String get cyberRefPemerasan;
+
+  /// No description provided for @cyberDescPemerasan.
+  ///
+  /// In id, this message translates to:
+  /// **'Mengancam pencemaran atau pembukaan rahasia agar korban memberikan barang/uang atau membuat pengakuan utang.'**
+  String get cyberDescPemerasan;
+
+  /// No description provided for @cyberGuidePemerasan.
+  ///
+  /// In id, this message translates to:
+  /// **'Sering terjadi pada kasus pinjol ilegal atau doxxing foto pribadi. Segera tangkap layar (screenshot) sebagai bukti hukum primer.'**
+  String get cyberGuidePemerasan;
+
+  /// No description provided for @cyberTitleHoaksOnar.
+  ///
+  /// In id, this message translates to:
+  /// **'Penyebaran Berita Bohong yang Memicu Keonaran'**
+  String get cyberTitleHoaksOnar;
+
+  /// No description provided for @cyberRefHoaksOnar.
+  ///
+  /// In id, this message translates to:
+  /// **'UU No. 1 Tahun 2024 Pasal 28 ayat (3) jo. Pasal 45A ayat (3)'**
+  String get cyberRefHoaksOnar;
+
+  /// No description provided for @cyberDescHoaksOnar.
+  ///
+  /// In id, this message translates to:
+  /// **'Menyiarkan informasi bohong yang mengakibatkan kerusuhan fisik atau keonaran di masyarakat luas.'**
+  String get cyberDescHoaksOnar;
+
+  /// No description provided for @cyberGuideHoaksOnar.
+  ///
+  /// In id, this message translates to:
+  /// **'Bukan delik aduan, aparat penegak hukum dapat langsung memproses. Saring sebelum sharing dan periksa cekfakta resmi.'**
+  String get cyberGuideHoaksOnar;
+
+  /// No description provided for @cyberTitlePenipuanKonsumen.
+  ///
+  /// In id, this message translates to:
+  /// **'Berita Bohong Merugikan Konsumen (Penipuan Online)'**
+  String get cyberTitlePenipuanKonsumen;
+
+  /// No description provided for @cyberRefPenipuanKonsumen.
+  ///
+  /// In id, this message translates to:
+  /// **'UU No. 1 Tahun 2024 Pasal 28 ayat (1) jo. Pasal 45A ayat (1)'**
+  String get cyberRefPenipuanKonsumen;
+
+  /// No description provided for @cyberDescPenipuanKonsumen.
+  ///
+  /// In id, this message translates to:
+  /// **'Menyebarkan informasi bohong dalam transaksi elektronik yang mengakibatkan kerugian materiil konsumen.'**
+  String get cyberDescPenipuanKonsumen;
+
+  /// No description provided for @cyberGuidePenipuanKonsumen.
+  ///
+  /// In id, this message translates to:
+  /// **'Mencakup penipuan toko online palsu, phishing perbankan, dan manipulasi promo dagang digital.'**
+  String get cyberGuidePenipuanKonsumen;
+
+  /// No description provided for @cyberTitleJualBeliData.
+  ///
+  /// In id, this message translates to:
+  /// **'Memperjualbelikan Data Pribadi Secara Ilegal'**
+  String get cyberTitleJualBeliData;
+
+  /// No description provided for @cyberRefJualBeliData.
+  ///
+  /// In id, this message translates to:
+  /// **'UU No. 27 Tahun 2022 (UU PDP) Pasal 65 ayat (2) jo. Pasal 67 ayat (2)'**
+  String get cyberRefJualBeliData;
+
+  /// No description provided for @cyberDescJualBeliData.
+  ///
+  /// In id, this message translates to:
+  /// **'Memperoleh, mengumpulkan, atau memperjualbelikan data pribadi yang bukan miliknya secara melawan hukum.'**
+  String get cyberDescJualBeliData;
+
+  /// No description provided for @cyberGuideJualBeliData.
+  ///
+  /// In id, this message translates to:
+  /// **'Berlaku bagi broker data, telemarketer ilegal, atau oknum yang membocorkan database nasabah/konsumen.'**
+  String get cyberGuideJualBeliData;
+
+  /// No description provided for @cyberTitleIllegalAccess.
+  ///
+  /// In id, this message translates to:
+  /// **'Akses Ilegal / Peretasan Akun & Sistem (Hacking)'**
+  String get cyberTitleIllegalAccess;
+
+  /// No description provided for @cyberRefIllegalAccess.
+  ///
+  /// In id, this message translates to:
+  /// **'UU No. 11/2008 jo. UU 1/2024 Pasal 30 jo. Pasal 46'**
+  String get cyberRefIllegalAccess;
+
+  /// No description provided for @cyberDescIllegalAccess.
+  ///
+  /// In id, this message translates to:
+  /// **'Mengakses sistem atau akun orang lain tanpa hak dengan cara menerobos atau melanggar pengamanan sandi/OTP.'**
+  String get cyberDescIllegalAccess;
+
+  /// No description provided for @cyberExemptIllegalAccess.
+  ///
+  /// In id, this message translates to:
+  /// **'Kecuali ethical hacker dengan izin tertulis resmi pengelola sistem.'**
+  String get cyberExemptIllegalAccess;
+
+  /// No description provided for @cyberGuideIllegalAccess.
+  ///
+  /// In id, this message translates to:
+  /// **'Membajak akun WhatsApp, media sosial, atau email orang lain tergolong pidana peretasan akses ilegal.'**
+  String get cyberGuideIllegalAccess;
 }
 
 class _AppLocalizationsDelegate

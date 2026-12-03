@@ -1791,4 +1791,104 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get licenseBadgeText => 'Personal & Non-Profit';
+
+  @override
+  String get cyberTitlePencemaran => 'Defamation / Attacking Honor';
+
+  @override
+  String get cyberRefPencemaran =>
+      'Law No. 1 of 2024 Art. 27A in conjunction with Art. 45(4)';
+
+  @override
+  String get cyberDescPencemaran =>
+      'Attacking another person\'s honor or good name by accusing them of something through an electronic system with the intent that it becomes publicly known.';
+
+  @override
+  String get cyberExemptPencemaran =>
+      'Exempted and NOT PUNISHABLE if done in the public interest or out of necessary self-defense.';
+
+  @override
+  String get cyberGuidePencemaran =>
+      'Criticism of public policy or agency performance is NOT a criminal offense. Absolute complaint offense (only the direct individual victim may report).';
+
+  @override
+  String get cyberTitlePemerasan => 'Cyber Extortion / Blackmail';
+
+  @override
+  String get cyberRefPemerasan =>
+      'Law No. 1 of 2024 Art. 27B in conjunction with Art. 45(10)';
+
+  @override
+  String get cyberDescPemerasan =>
+      'Threatening defamation or disclosure of secrets so the victim hands over goods/money or makes a debt acknowledgment.';
+
+  @override
+  String get cyberGuidePemerasan =>
+      'Common in illegal online loans or personal photo doxxing. Take screenshots immediately as primary legal evidence.';
+
+  @override
+  String get cyberTitleHoaksOnar => 'Spreading Hoaxes Causing Public Disorder';
+
+  @override
+  String get cyberRefHoaksOnar =>
+      'Law No. 1 of 2024 Art. 28(3) in conjunction with Art. 45A(3)';
+
+  @override
+  String get cyberDescHoaksOnar =>
+      'Broadcasting false information that causes physical riots or public disorder in wider society.';
+
+  @override
+  String get cyberGuideHoaksOnar =>
+      'Not a complaint offense; law enforcement can prosecute directly. Verify before sharing and check official fact-checkers.';
+
+  @override
+  String get cyberTitlePenipuanKonsumen =>
+      'False Information Harming Consumers (Online Fraud)';
+
+  @override
+  String get cyberRefPenipuanKonsumen =>
+      'Law No. 1 of 2024 Art. 28(1) in conjunction with Art. 45A(1)';
+
+  @override
+  String get cyberDescPenipuanKonsumen =>
+      'Spreading false information in electronic transactions that results in material loss to consumers.';
+
+  @override
+  String get cyberGuidePenipuanKonsumen =>
+      'Covers fake online store scams, banking phishing, and manipulation of digital commerce promos.';
+
+  @override
+  String get cyberTitleJualBeliData => 'Illegal Trading of Personal Data';
+
+  @override
+  String get cyberRefJualBeliData =>
+      'Law No. 27 of 2022 (PDP Law) Art. 65(2) in conjunction with Art. 67(2)';
+
+  @override
+  String get cyberDescJualBeliData =>
+      'Unlawfully obtaining, collecting, or buying and selling personal data that does not belong to oneself.';
+
+  @override
+  String get cyberGuideJualBeliData =>
+      'Applies to data brokers, illegal telemarketers, or individuals leaking customer/consumer databases.';
+
+  @override
+  String get cyberTitleIllegalAccess =>
+      'Illegal Access / Account & System Hacking';
+
+  @override
+  String get cyberRefIllegalAccess =>
+      'Law No. 11/2008 in conjunction with Law 1/2024 Art. 30 & Art. 46';
+
+  @override
+  String get cyberDescIllegalAccess =>
+      'Accessing another person\'s system or account without authorization by bypassing or breaching password/OTP security.';
+
+  @override
+  String get cyberExemptIllegalAccess =>
+      'Except ethical hackers with official written permission from the system operator.';
+
+  @override
+  String get cyberGuideIllegalAccess =>
+      'Hijacking someone else\'s WhatsApp, social media, or email account constitutes the crime of illegal access hacking.';
 }

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:package_info_plus/package_info_plus.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../../core/providers/app_providers.dart';
 import '../../core/providers/locale_provider.dart';
 import '../../core/providers/theme_provider.dart';
@@ -359,6 +360,52 @@ class SettingsScreen extends ConsumerWidget {
             style: theme.textTheme.bodySmall?.copyWith(
               color: c.textSecondary,
               height: 1.6,
+            ),
+          ),
+          const SizedBox(height: AppSpacing.md),
+          AppCard(
+            padding: const EdgeInsets.all(AppSpacing.md),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                for (final source in const [
+                  ('JDIH BPK RI', 'https://peraturan.bpk.go.id'),
+                  ('JDIH Kemenkumham RI', 'https://jdih.kemenkumham.go.id'),
+                  ('JDIH Mahkamah Agung RI', 'https://jdih.mahkamahagung.go.id'),
+                ])
+                  InkWell(
+                    onTap: () => launchUrl(
+                      Uri.parse(source.$2),
+                      mode: LaunchMode.externalApplication,
+                    ),
+                    borderRadius: BorderRadius.circular(8),
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(
+                        vertical: AppSpacing.xs,
+                        horizontal: AppSpacing.xs,
+                      ),
+                      child: Row(
+                        children: [
+                          Icon(
+                            Icons.open_in_new_rounded,
+                            size: 16,
+                            color: theme.colorScheme.primary,
+                          ),
+                          const SizedBox(width: AppSpacing.sm),
+                          Expanded(
+                            child: Text(
+                              '${source.$1} — ${source.$2}',
+                              style: theme.textTheme.bodySmall?.copyWith(
+                                color: theme.colorScheme.primary,
+                                decoration: TextDecoration.underline,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+              ],
             ),
           ),
           const SizedBox(height: AppSpacing.xxl),

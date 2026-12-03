@@ -1790,4 +1790,104 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get licenseBadgeText => 'شخصي وغير ربحي';
+
+  @override
+  String get cyberTitlePencemaran => 'التشهير / المساس بالشرف والسمعة';
+
+  @override
+  String get cyberRefPencemaran =>
+      'القانون رقم 1 لسنة 2024 المادة 27A مع المادة 45(4)';
+
+  @override
+  String get cyberDescPencemaran =>
+      'المساس بشرف شخص آخر أو سمعته باتهامه بأمر عبر نظام إلكتروني بقصد إعلانه للعموم.';
+
+  @override
+  String get cyberExemptPencemaran =>
+      'يُستثنى ولا يُعاقب عليه إذا تم للمصلحة العامة أو بدافع الدفاع الضروري عن النفس.';
+
+  @override
+  String get cyberGuidePencemaran =>
+      'نقد السياسات العامة أو أداء الجهات ليس جريمة جنائية. جريمة شكوى مطلقة (لا يبلغ عنها إلا المتضرر الفرد مباشرة).';
+
+  @override
+  String get cyberTitlePemerasan => 'الابتزاز / التهديد الإلكتروني';
+
+  @override
+  String get cyberRefPemerasan =>
+      'القانون رقم 1 لسنة 2024 المادة 27B مع المادة 45(10)';
+
+  @override
+  String get cyberDescPemerasan =>
+      'التهديد بالتشهير أو كشف الأسرار لإجبار الضحية على تسليم أموال/ممتلكات أو توقيع إقرار بالدين.';
+
+  @override
+  String get cyberGuidePemerasan =>
+      'شائع في قروض الإنترنت غير القانونية أو تسريب الصور الشخصية. التقط لقطات شاشة فوراً كدليل قانوني أساسي.';
+
+  @override
+  String get cyberTitleHoaksOnar => 'نشر أخبار كاذبة تثير الفوضى العامة';
+
+  @override
+  String get cyberRefHoaksOnar =>
+      'القانون رقم 1 لسنة 2024 المادة 28(3) مع المادة 45A(3)';
+
+  @override
+  String get cyberDescHoaksOnar =>
+      'بث معلومات كاذبة تؤدي إلى شغب مادي أو اضطراب عام في المجتمع.';
+
+  @override
+  String get cyberGuideHoaksOnar =>
+      'ليست جريمة شكوى، يمكن لجهات إنفاذ القانون الملاحقة مباشرة. تحقق قبل المشاركة وراجع منصات تقصي الحقائق الرسمية.';
+
+  @override
+  String get cyberTitlePenipuanKonsumen =>
+      'معلومات كاذبة تضر بالمستهلكين (الاحتيال الإلكتروني)';
+
+  @override
+  String get cyberRefPenipuanKonsumen =>
+      'القانون رقم 1 لسنة 2024 المادة 28(1) مع المادة 45A(1)';
+
+  @override
+  String get cyberDescPenipuanKonsumen =>
+      'نشر معلومات كاذبة في المعاملات الإلكترونية تؤدي إلى خسارة مادية للمستهلكين.';
+
+  @override
+  String get cyberGuidePenipuanKonsumen =>
+      'يشمل احتيال المتاجر الإلكترونية الوهمية، والتصيد المصرفي، والتلاعب بالعروض التجارية الرقمية.';
+
+  @override
+  String get cyberTitleJualBeliData => 'الاتجار غير المشروع بالبيانات الشخصية';
+
+  @override
+  String get cyberRefJualBeliData =>
+      'القانون رقم 27 لسنة 2022 (قانون حماية البيانات) المادة 65(2) مع المادة 67(2)';
+
+  @override
+  String get cyberDescJualBeliData =>
+      'الحصول على بيانات شخصية لا يملكها الشخص أو جمعها أو بيعها وشراؤها بشكل مخالف للقانون.';
+
+  @override
+  String get cyberGuideJualBeliData =>
+      'ينطبق على وسطاء البيانات، والمسوقين الهاتفيين غير القانونيين، أو من يسربون قواعد بيانات العملاء.';
+
+  @override
+  String get cyberTitleIllegalAccess =>
+      'الدخول غير المشروع / اختراق الحسابات والأنظمة';
+
+  @override
+  String get cyberRefIllegalAccess =>
+      'القانون رقم 11/2008 مع القانون 1/2024 المادة 30 والمادة 46';
+
+  @override
+  String get cyberDescIllegalAccess =>
+      'الدخول إلى نظام أو حساب شخص آخر دون وجه حق عبر تجاوز أو خرق حماية كلمة المرور أو رمز التحقق.';
+
+  @override
+  String get cyberExemptIllegalAccess =>
+      'باستثناء المخترقين الأخلاقيين الحاصلين على إذن خطي رسمي من مشغل النظام.';
+
+  @override
+  String get cyberGuideIllegalAccess =>
+      'الاستيلاء على حساب واتساب أو وسائل التواصل الاجتماعي أو البريد الإلكتروني لشخص آخر يعد جريمة اختراق.';
 }
