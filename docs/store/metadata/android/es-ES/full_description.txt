@@ -24,9 +24,8 @@ Ojo: RuleBook es divulgación legal práctica, no asesoramiento jurídico. El co
 
 Lleva RuleBook en el móvil para la próxima vez que lo necesites.
 
-Parte de la familia de apps faishal.id.
 Aviso legal y fuentes oficiales:
 RuleBook es una aplicación independiente que no representa ni está afiliada a ninguna entidad gubernamental. Todas las referencias legales proceden de los portales oficiales del gobierno de Indonesia:
 • JDIH BPK RI: https://peraturan.bpk.go.id
 • JDIH Kemenkum RI: https://jdih.kemenkum.go.id
-• JDIH Mahkamah Agung RI: https://jdih.mahkamahagung.go.id
+• JDIH Nasional RI: https://jdihn.go.id

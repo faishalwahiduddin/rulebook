@@ -24,9 +24,8 @@ RuleBook دليل جيب للقانون الإندونيسي موجّه لعام
 
 احتفظ بـRuleBook على هاتفك للمرة القادمة التي تحتاجه فيها.
 
-جزء من مجموعة تطبيقات faishal.id.
 إخلاء المسؤولية والمصادر الرسمية:
 RuleBook تطبيق مستقل ولا يمثل أي جهة حكومية ولا يتبع لها. جميع المراجع القانونية مأخوذة من البوابات الرسمية لحكومة جمهورية إندونيسيا:
 • JDIH BPK RI: https://peraturan.bpk.go.id
 • JDIH Kemenkum RI: https://jdih.kemenkum.go.id
-• JDIH Mahkamah Agung RI: https://jdih.mahkamahagung.go.id
+• JDIH Nasional RI: https://jdihn.go.id

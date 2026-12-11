@@ -371,7 +371,7 @@ class SettingsScreen extends ConsumerWidget {
                 for (final source in const [
                   ('JDIH BPK RI', 'https://peraturan.bpk.go.id'),
                   ('JDIH Kemenkum RI', 'https://jdih.kemenkum.go.id'),
-                  ('JDIH Mahkamah Agung RI', 'https://jdih.mahkamahagung.go.id'),
+                  ('JDIH Nasional RI', 'https://jdihn.go.id'),
                 ])
                   InkWell(
                     onTap: () => launchUrl(
