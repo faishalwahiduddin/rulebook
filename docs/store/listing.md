@@ -46,8 +46,6 @@ Catatan: RuleBook adalah edukasi hukum praktis, bukan nasihat hukum. Konten dipe
 
 Simpan RuleBook di HP sebelum razia berikutnya.
 
-Bagian dari keluarga aplikasi faishal.id.
-
 </details>
 
 **Release notes** — versionCode 16 (60/500)
@@ -107,8 +105,6 @@ Note: RuleBook is practical legal education, not legal advice. Content is update
 
 Keep RuleBook on your phone for the next time you need it.
 
-Part of the faishal.id app family.
-
 </details>
 
 **Release notes** — versionCode 16 (69/500)
@@ -167,8 +163,6 @@ RuleBook دليل جيب للقانون الإندونيسي موجّه لعام
 ملاحظة: RuleBook تثقيف قانوني عملي وليس استشارة قانونية. يُحدَّث المحتوى مع إصدارات التطبيق الجديدة، لذا راجع أحدث اللوائح أو استشر محاميًا في القضايا الفعلية.
 
 احتفظ بـRuleBook على هاتفك للمرة القادمة التي تحتاجه فيها.
-
-جزء من مجموعة تطبيقات faishal.id.
 
 </details>
 
@@ -351,8 +345,6 @@ Ojo: RuleBook es divulgación legal práctica, no asesoramiento jurídico. El co
 
 Lleva RuleBook en el móvil para la próxima vez que lo necesites.
 
-Parte de la familia de apps faishal.id.
-
 </details>
 
 **Release notes** — versionCode 16 (51/500)
@@ -369,4 +361,3 @@ Parte de la familia de apps faishal.id.
 2. **Calculadoras** — Horas extras, liquidación y multas
 3. **Listas de control** — Protocolos de emergencia y auditoría
 4. **Sin conexión** — No requiere conexión a internet
-

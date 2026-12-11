@@ -23,5 +23,3 @@ Most law apps just dump the full text of a statute. RuleBook focuses on the rule
 Note: RuleBook is practical legal education, not legal advice. Content is updated with new app versions, so for a real case, check the latest regulation or talk to a lawyer.
 
 Keep RuleBook on your phone for the next time you need it.
-
-Part of the faishal.id app family.

@@ -23,5 +23,3 @@ Casi todas las apps de leyes te sueltan el texto completo de la norma. RuleBook 
 Ojo: RuleBook es divulgación legal práctica, no asesoramiento jurídico. El contenido se actualiza con cada versión nueva de la app; para un caso real, consulta la norma vigente o a un abogado.
 
 Lleva RuleBook en el móvil para la próxima vez que lo necesites.
-
-Parte de la familia de apps faishal.id.
