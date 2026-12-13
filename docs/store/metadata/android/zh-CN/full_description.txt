@@ -23,10 +23,10 @@ RuleBook 是一本写给普通人的印尼法律口袋指南。被交警拦下�
 请注意：RuleBook 是实用的法律科普，不构成法律意见。内容随应用新版本更新，遇到实际案件时，请核对最新法规或咨询律师。
 
 现在就把 RuleBook 装进手机，需要时随手就能查。
-
-faishal.id 应用家族成员之一。
 免责声明与官方来源：
 RuleBook 为独立应用，不代表任何政府机构，亦无任何官方隶属关系。所有法规参考均源自印度尼西亚共和国政府官方门户网站：
 • JDIH BPK RI: https://peraturan.bpk.go.id
 • JDIH Kemenkum RI: https://jdih.kemenkum.go.id
 • JDIH Nasional RI: https://jdihn.go.id
+
+由 faishal.id 开发。

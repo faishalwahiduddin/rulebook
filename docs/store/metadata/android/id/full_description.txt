@@ -27,3 +27,5 @@ RuleBook adalah aplikasi independen yang tidak berafiliasi dengan, disponsori ol
 • JDIH BPK RI: https://peraturan.bpk.go.id
 • JDIH Kemenkum RI: https://jdih.kemenkum.go.id
 • JDIH Nasional RI: https://jdihn.go.id
+
+Dikembangkan oleh faishal.id.

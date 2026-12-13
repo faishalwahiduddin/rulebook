@@ -46,6 +46,8 @@ Catatan: RuleBook adalah edukasi hukum praktis, bukan nasihat hukum. Konten dipe
 
 Simpan RuleBook di HP sebelum razia berikutnya.
 
+Dikembangkan oleh faishal.id.
+
 </details>
 
 **Release notes** — versionCode 16 (60/500)
@@ -104,6 +106,8 @@ Most law apps just dump the full text of a statute. RuleBook focuses on the rule
 Note: RuleBook is practical legal education, not legal advice. Content is updated with new app versions, so for a real case, check the latest regulation or talk to a lawyer.
 
 Keep RuleBook on your phone for the next time you need it.
+
+Developed by faishal.id.
 
 </details>
 
@@ -164,6 +168,8 @@ RuleBook دليل جيب للقانون الإندونيسي موجّه لعام
 
 احتفظ بـRuleBook على هاتفك للمرة القادمة التي تحتاجه فيها.
 
+من تطوير faishal.id.
+
 </details>
 
 **Release notes** — versionCode 16 (39/500)
@@ -223,7 +229,7 @@ RuleBookを選ぶ理由
 
 必要になったときのために、RuleBookをスマホに入れておきましょう。
 
-faishal.id アプリファミリーの一つです。
+開発元：faishal.id
 
 </details>
 
@@ -284,7 +290,7 @@ RuleBook 是一本写给普通人的印尼法律口袋指南。被交警拦下�
 
 现在就把 RuleBook 装进手机，需要时随手就能查。
 
-faishal.id 应用家族成员之一。
+由 faishal.id 开发。
 
 </details>
 
@@ -344,6 +350,8 @@ Casi todas las apps de leyes te sueltan el texto completo de la norma. RuleBook 
 Ojo: RuleBook es divulgación legal práctica, no asesoramiento jurídico. El contenido se actualiza con cada versión nueva de la app; para un caso real, consulta la norma vigente o a un abogado.
 
 Lleva RuleBook en el móvil para la próxima vez que lo necesites.
+
+Desarrollado por faishal.id.
 
 </details>
 

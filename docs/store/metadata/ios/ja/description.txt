@@ -24,4 +24,4 @@ RuleBookを選ぶ理由
 
 必要になったときのために、RuleBookをスマホに入れておきましょう。
 
-faishal.id アプリファミリーの一つです。
+開発元：faishal.id

@@ -24,4 +24,4 @@ RuleBook 是一本写给普通人的印尼法律口袋指南。被交警拦下�
 
 现在就把 RuleBook 装进手机，需要时随手就能查。
 
-faishal.id 应用家族成员之一。
+由 faishal.id 开发。

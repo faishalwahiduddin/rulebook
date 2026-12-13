@@ -29,3 +29,5 @@ RuleBook is an independent app and does not represent, and is not affiliated wit
 • JDIH BPK RI: https://peraturan.bpk.go.id
 • JDIH Ministry of Law & Human Rights: https://jdih.kemenkum.go.id
 • National Legal Documentation Network (JDIHN RI): https://jdihn.go.id
+
+Developed by faishal.id.
