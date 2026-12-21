@@ -189,7 +189,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get yearsOfService => 'Years of Service';
 
   @override
-  String get monthlySalary => 'Monthly Base Salary + Fixed Allowances (IDR)';
+  String get monthlySalary => 'Monthly Base Salary + Fixed Allowances';
 
   @override
   String get terminationReason => 'Termination (Layoff) Reason';
@@ -313,10 +313,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get overtimeLegalBasis =>
-      'Legal Basis: PP No. 35 of 2021 Articles 26–31. Hourly wages are calculated as 1/173 x Monthly Wages (Basic Salary + Fixed Allowance).';
+      'Legal Basis: Government Regulation No. 35/2021 Art. 26–31. Hourly wages are calculated as 1/173 x Monthly Wages (Basic Salary + Fixed Allowance).';
 
   @override
-  String get monthlyBasicSalaryRp => 'Monthly Basic Salary (Rp)';
+  String get monthlyBasicSalaryRp => 'Monthly Basic Salary';
 
   @override
   String get totalOvertimeHours => 'Total Overtime Hours';
@@ -337,7 +337,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get overtimeRateHoliday =>
-      'Official holiday overtime rates (PP 35/2021)';
+      'Official holiday overtime rates (Statutory Regulation 35/2021)';
 
   @override
   String get overtimeRateRegular =>
@@ -358,10 +358,10 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get severanceLegalBasis =>
-      'Official Severance Pay Calculator according to PP No. 35/2021 jo. Job Creation Law no. 6/2023. Calculating Severance Pay (UP), Long Service Awards (UPMK), & Replacement Rights (UPH).';
+      'Official Severance Pay Calculator according to Government Regulation No. 35/2021 & Labor Law. Calculates Severance Pay, Long Service Awards, & Replacement Rights.';
 
   @override
-  String get basicSalaryFixedAllowance => 'Basic Salary + Fixed Allowance (Rp)';
+  String get basicSalaryFixedAllowance => 'Basic Salary + Fixed Allowance';
 
   @override
   String get serviceExtraMonths => 'Overage (Months)';
@@ -386,7 +386,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get thrLegalBasis =>
-      'Legal Basis: Minister of Manpower Regulation No. 6/2016 jo. PP 36/2021. Work period >= 12 months = 1 month full salary. Working period 1 to 1 12 months is calculated proportionally (prorated).';
+      'Legal Basis: Manpower Regulation No. 6/2016 & Reg. 36/2021. Work period >= 12 months = 1 month full salary. Period 1 to 11 months is prorated.';
 
   @override
   String get monthlyNetWage =>
@@ -810,11 +810,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get errorSalaryInvalid => 'Salary amount must be a valid number';
 
   @override
-  String get errorSalaryMin => 'Basic salary must be at least Rp 100,000';
+  String get errorSalaryMin => 'Basic salary must be at least 100,000';
 
   @override
   String get errorSalaryMax =>
-      'Basic salary exceeds simulation limit (maximum Rp 1 Billion)';
+      'Basic salary exceeds simulation limit (maximum 1 Billion)';
 
   @override
   String get errorOvertimeHoursRequired => 'Total overtime hours is required';
@@ -858,7 +858,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ruleTraffic01Penalty =>
-      'Maximum fine of Rp 500,000 or up to 2 months imprisonment';
+      'Statutory fine or up to 2 months imprisonment';
 
   @override
   String get ruleTraffic01Explanation =>
@@ -881,7 +881,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ruleTraffic02Penalty =>
-      'Maximum fine of Rp 750,000 or up to 3 months imprisonment';
+      'Statutory fine or up to 3 months imprisonment';
 
   @override
   String get ruleTraffic02Explanation =>
@@ -905,11 +905,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ruleTraffic03Penalty =>
-      'No license: max Rp 1,000,000 fine; No registration card: max Rp 500,000 fine';
+      'Statutory fine for driving without a valid license or vehicle registration';
 
   @override
   String get ruleTraffic03Explanation =>
-      'Every motorist on public roads must hold a valid license matching the vehicle class and carry the authentic vehicle registration certificate (STNK).';
+      'Every motorist on public roads must hold a valid license matching the vehicle class and carry the authentic vehicle registration certificate.';
 
   @override
   String get ruleTraffic03Dos =>
@@ -929,7 +929,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ruleTraffic04Penalty =>
-      'Maximum fine of Rp 100,000 or up to 15 days detention';
+      'Statutory fine or up to 15 days detention';
 
   @override
   String get ruleTraffic04Explanation =>
@@ -952,7 +952,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ruleTraffic05Penalty =>
-      'Maximum fine of Rp 250,000 or up to 1 month detention';
+      'Statutory fine or up to 1 month detention';
 
   @override
   String get ruleTraffic05Explanation =>
@@ -976,7 +976,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ruleTraffic06Penalty =>
-      'Maximum fine of Rp 500,000 or up to 2 months imprisonment';
+      'Statutory fine or up to 2 months imprisonment';
 
   @override
   String get ruleTraffic06Explanation =>
@@ -1000,7 +1000,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ruleTraffic07Penalty =>
-      'Maximum fine of Rp 500,000 or up to 2 months imprisonment';
+      'Statutory fine or up to 2 months imprisonment';
 
   @override
   String get ruleTraffic07Explanation =>
@@ -1024,7 +1024,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ruleTraffic08Penalty =>
-      'Maximum fine of Rp 250,000 or up to 1 month detention';
+      'Statutory fine or up to 1 month detention';
 
   @override
   String get ruleTraffic08Explanation =>
@@ -1155,12 +1155,11 @@ class AppLocalizationsEn extends AppLocalizations {
       'Assume contract workers hold no statutory compensation rights\nKeep employees on rolling temporary contracts indefinitely for permanent core jobs';
 
   @override
-  String get ruleLabor06Title =>
-      'Mandatory Social Security Enrollment (BPJS Ketenagakerjaan)';
+  String get ruleLabor06Title => 'Mandatory Social Security Enrollment';
 
   @override
   String get ruleLabor06Summary =>
-      'Employers must enroll all staff in BPJS Employment programs covering accident, death, old age, and pension insurance.';
+      'Employers must enroll all staff in statutory employment social security covering accident, death, old age, and pension insurance.';
 
   @override
   String get ruleLabor06Penalty =>
@@ -1172,11 +1171,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ruleLabor06Dos =>
-      'Verify active membership and check old-age savings balances via the official JMO app\nReport to labor authorities if employee salary deductions are not forwarded to BPJS';
+      'Verify active membership and check old-age savings balances via the official social security portal\nReport to labor authorities if salary deductions are not remitted';
 
   @override
   String get ruleLabor06Donts =>
-      'Permit payroll wage deductions without receiving genuine official BPJS participant cards\nEngage in hazardous tasks without verified Work Accident Insurance coverage';
+      'Permit payroll wage deductions without receiving official social security participant credentials\nEngage in hazardous tasks without verified Work Accident Insurance coverage';
 
   @override
   String get rulePrivacy01Title =>
@@ -1188,7 +1187,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get rulePrivacy01Penalty =>
-      'Maximum 2 years imprisonment and/or a maximum fine of Rp 400,000,000';
+      'Maximum 2 years imprisonment and/or statutory fine';
 
   @override
   String get rulePrivacy01Explanation =>
@@ -1258,7 +1257,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get rulePrivacy04Penalty =>
-      'Maximum 5 years imprisonment and/or a maximum fine of Rp 5,000,000,000';
+      'Maximum 5 years imprisonment and/or statutory fine';
 
   @override
   String get rulePrivacy04Explanation =>
@@ -1282,7 +1281,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get rulePrivacy05Penalty =>
-      'Maximum 6 years imprisonment and/or a maximum fine of Rp 1,000,000,000';
+      'Maximum 6 years imprisonment and/or statutory fine';
 
   @override
   String get rulePrivacy05Explanation =>
@@ -1305,7 +1304,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ruleConsumer01Penalty =>
-      'Maximum 5 years imprisonment or a maximum fine of Rp 2,000,000,000';
+      'Maximum 5 years imprisonment or statutory fine';
 
   @override
   String get ruleConsumer01Explanation =>
@@ -1329,7 +1328,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ruleConsumer02Penalty =>
-      'Maximum 5 years imprisonment or a maximum fine of Rp 2,000,000,000';
+      'Maximum 5 years imprisonment or statutory fine';
 
   @override
   String get ruleConsumer02Explanation =>
@@ -1353,7 +1352,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ruleConsumer03Penalty =>
-      'Maximum 5 years imprisonment or a maximum fine of Rp 2,000,000,000';
+      'Maximum 5 years imprisonment or statutory fine';
 
   @override
   String get ruleConsumer03Explanation =>
@@ -1377,7 +1376,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ruleConsumer04Penalty =>
-      'Maximum 5 years imprisonment or a maximum fine of Rp 2,000,000,000';
+      'Maximum 5 years imprisonment or statutory fine';
 
   @override
   String get ruleConsumer04Explanation =>
@@ -1448,7 +1447,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ruleSafety03Penalty =>
-      'Individual fines up to Rp 50,000,000 or up to 6 months imprisonment under municipal bylaws';
+      'Statutory individual fines or up to 6 months imprisonment under municipal bylaws';
 
   @override
   String get ruleSafety03Explanation =>
@@ -1496,7 +1495,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get ruleEthics01Penalty =>
-      'Life imprisonment or 4 to 20 years prison plus fines up to Rp 1,000,000,000';
+      'Life imprisonment or 4 to 20 years prison plus statutory fines';
 
   @override
   String get ruleEthics01Explanation =>
@@ -1689,7 +1688,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String copyOvertimeSummary(String salary, String hours, String pay) {
-    return 'RuleBook overtime simulation\nSalary: $salary\nHours: $hours\nEstimated pay: $pay\nBasis: PP 35/2021';
+    return 'RuleBook overtime simulation\nSalary: $salary\nHours: $hours\nEstimated pay: $pay\nBasis: Statutory Reg. 35/2021';
   }
 
   @override
@@ -1891,4 +1890,13 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get cyberGuideIllegalAccess =>
       'Hijacking someone else\'s WhatsApp, social media, or email account constitutes the crime of illegal access hacking.';
+
+  @override
+  String get localeGerman => 'Deutsch';
+
+  @override
+  String get localeFrench => 'Français';
+
+  @override
+  String get localePolish => 'Polski';
 }

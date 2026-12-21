@@ -6,11 +6,14 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
 import 'app_localizations_ar.dart';
+import 'app_localizations_de.dart';
 import 'app_localizations_en.dart';
 import 'app_localizations_es.dart';
+import 'app_localizations_fr.dart';
 import 'app_localizations_id.dart';
 import 'app_localizations_ja.dart';
 import 'app_localizations_jv.dart';
+import 'app_localizations_pl.dart';
 import 'app_localizations_su.dart';
 import 'app_localizations_zh.dart';
 
@@ -101,11 +104,14 @@ abstract class AppLocalizations {
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
     Locale('ar'),
+    Locale('de'),
     Locale('en'),
     Locale('es'),
+    Locale('fr'),
     Locale('id'),
     Locale('ja'),
     Locale('jv'),
+    Locale('pl'),
     Locale('su'),
     Locale('zh'),
   ];
@@ -3323,6 +3329,24 @@ abstract class AppLocalizations {
   /// In id, this message translates to:
   /// **'Membajak akun WhatsApp, media sosial, atau email orang lain tergolong pidana peretasan akses ilegal.'**
   String get cyberGuideIllegalAccess;
+
+  /// No description provided for @localeGerman.
+  ///
+  /// In id, this message translates to:
+  /// **'Deutsch'**
+  String get localeGerman;
+
+  /// No description provided for @localeFrench.
+  ///
+  /// In id, this message translates to:
+  /// **'Français'**
+  String get localeFrench;
+
+  /// No description provided for @localePolish.
+  ///
+  /// In id, this message translates to:
+  /// **'Polski'**
+  String get localePolish;
 }
 
 class _AppLocalizationsDelegate
@@ -3337,11 +3361,14 @@ class _AppLocalizationsDelegate
   @override
   bool isSupported(Locale locale) => <String>[
     'ar',
+    'de',
     'en',
     'es',
+    'fr',
     'id',
     'ja',
     'jv',
+    'pl',
     'su',
     'zh',
   ].contains(locale.languageCode);
@@ -3355,16 +3382,22 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
   switch (locale.languageCode) {
     case 'ar':
       return AppLocalizationsAr();
+    case 'de':
+      return AppLocalizationsDe();
     case 'en':
       return AppLocalizationsEn();
     case 'es':
       return AppLocalizationsEs();
+    case 'fr':
+      return AppLocalizationsFr();
     case 'id':
       return AppLocalizationsId();
     case 'ja':
       return AppLocalizationsJa();
     case 'jv':
       return AppLocalizationsJv();
+    case 'pl':
+      return AppLocalizationsPl();
     case 'su':
       return AppLocalizationsSu();
     case 'zh':

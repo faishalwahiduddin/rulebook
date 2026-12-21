@@ -313,7 +313,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get overtimeLegalBasis =>
-      'الأساس القانوني: PP رقم 35 لسنة 2021 المواد 26-31. يتم احتساب الأجر بالساعة على أنه 1/173 × الأجر الشهري (الراتب الأساسي + العلاوة الثابتة).';
+      'الأساس القانوني: اللائحة الحكومية رقم 35 لسنة 2021 المواد 26-31. يُحسب الأجر بالساعة بنسبة 1/173 × الأجر الشهري (الراتب الأساسي + البدلات الثابتة).';
 
   @override
   String get monthlyBasicSalaryRp => 'الراتب الأساسي الشهري (روبية)';
@@ -337,7 +337,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get overtimeRateHoliday =>
-      'أسعار العمل الإضافي الرسمي للعطلات (PP 35/2021)';
+      'معدلات العمل الإضافي الرسمي للعطلات (اللائحة 35/2021)';
 
   @override
   String get overtimeRateRegular =>
@@ -358,7 +358,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get severanceLegalBasis =>
-      'حاسبة تعويضات نهاية الخدمة الرسمية حسب PP رقم 35/2021 جو. قانون خلق فرص العمل رقم . 6/2023. حساب مكافأة نهاية الخدمة (UP)، ومكافآت الخدمة الطويلة (UPMK)، وحقوق الاستبدال (UPH).';
+      'حاسبة تعويضات نهاية الخدمة الرسمية وفق اللائحة الحكومية رقم 35/2021 وقانون العمل. تحسب مكافأة نهاية الخدمة ومكافأة الأقدمية وتعويض الحقوق.';
 
   @override
   String get basicSalaryFixedAllowance =>
@@ -1153,7 +1153,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get ruleLabor06Title =>
-      'إلزامية التسجيل في التأمينات الاجتماعية للعمل (BPJS)';
+      'إلزامية التسجيل في التأمينات الاجتماعية للعمل';
 
   @override
   String get ruleLabor06Summary =>
@@ -1688,7 +1688,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String copyOvertimeSummary(String salary, String hours, String pay) {
-    return 'محاكاة العمل الإضافي RuleBook\nالراتب: $salary\nالساعات: $hours\nالأجر التقديري: $pay\nالأساس: PP 35/2021';
+    return 'محاكاة العمل الإضافي RuleBook\nالراتب: $salary\nالساعات: $hours\nالأجر التقديري: $pay\nالأساس: اللائحة 35/2021';
   }
 
   @override
@@ -1890,4 +1890,13 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get cyberGuideIllegalAccess =>
       'الاستيلاء على حساب واتساب أو وسائل التواصل الاجتماعي أو البريد الإلكتروني لشخص آخر يعد جريمة اختراق.';
+
+  @override
+  String get localeGerman => 'Deutsch';
+
+  @override
+  String get localeFrench => 'Français';
+
+  @override
+  String get localePolish => 'Polski';
 }

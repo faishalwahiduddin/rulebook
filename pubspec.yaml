@@ -2,7 +2,7 @@ name: rulebook
 description: "RuleBook — Pocket Rules, Regulations & Guidelines: Buku saku aturan lalu lintas, SOP, hukum, dan regulasi penting offline di saku Anda."
 publish_to: 'none'
 
-version: 1.4.8+33
+version: 1.7.0+36
 environment:
   sdk: ^3.12.2
 
@@ -28,6 +28,9 @@ dependencies:
   web: ^1.1.1
   url_launcher: ^6.3.3
   home_widget: ^0.10.0
+  google_mlkit_document_scanner: ^0.7.2
+  google_mlkit_text_recognition: ^1.0.3
+  mediapipe_genai: ^0.0.1
 
 dev_dependencies:
   flutter_test:

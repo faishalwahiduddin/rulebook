@@ -315,10 +315,10 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get overtimeLegalBasis =>
-      'Base Legal: PP No. 35 de 2021 Artículos 26-31. Los salarios por hora se calculan como 1/173 x Salario Mensual (Salario Básico + Asignación Fija).';
+      'Base legal: Reglamento Gubernamental n.º 35 de 2021, arts. 26-31. El salario por hora se calcula como 1/173 × salario mensual (salario base + asignaciones fijas).';
 
   @override
-  String get monthlyBasicSalaryRp => 'Salario Básico Mensual (Rp)';
+  String get monthlyBasicSalaryRp => 'Salario Básico Mensual';
 
   @override
   String get totalOvertimeHours => 'Total de horas extras';
@@ -340,7 +340,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get overtimeRateHoliday =>
-      'Tarifas oficiales de horas extras de vacaciones (PP 35/2021)';
+      'Tarifas oficiales de horas extra en festivos (Reglamento 35/2021)';
 
   @override
   String get overtimeRateRegular =>
@@ -361,11 +361,10 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get severanceLegalBasis =>
-      'Calculadora Oficial de Indemnizaciones por Cesantía según PP N° 35/2021 jo. Ley de Creación de Empleo núm. 6/2023. Calcular la indemnización por despido (UP), las indemnizaciones por antigüedad (UPMK) y los derechos de reemplazo (UPH).';
+      'Calculadora oficial de indemnización por despido según el Reglamento n.º 35/2021 y la Ley Laboral. Calcula indemnización, prima de antigüedad y compensación de derechos.';
 
   @override
-  String get basicSalaryFixedAllowance =>
-      'Salario Básico + Asignación Fija (Rp)';
+  String get basicSalaryFixedAllowance => 'Salario Básico + Asignación Fija';
 
   @override
   String get serviceExtraMonths => 'Exceso (meses)';
@@ -390,7 +389,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get thrLegalBasis =>
-      'Base jurídica: Reglamento del Ministro de Mano de Obra n.º 6/2016 jo. PP 36/2021. Periodo de trabajo >= 12 meses = 1 mes de salario completo. El período de trabajo de 1 a 1 12 meses se calcula proporcionalmente (prorrateado).';
+      'Base jurídica: Reglamento Laboral n.º 6/2016 y Reg. 36/2021. Antigüedad >= 12 meses = 1 mes de salario completo; de 1 a 11 meses se calcula de forma proporcional.';
 
   @override
   String get monthlyNetWage =>
@@ -822,11 +821,11 @@ class AppLocalizationsEs extends AppLocalizations {
       'El monto del salario debe ser un número válido';
 
   @override
-  String get errorSalaryMin => 'El salario básico mínimo es de Rp 100.000';
+  String get errorSalaryMin => 'El salario básico mínimo es de 100.000';
 
   @override
   String get errorSalaryMax =>
-      'El salario básico supera el límite de simulación (máximo Rp 1 mil millones)';
+      'El salario básico supera el límite de simulación (máximo 1.000 millones)';
 
   @override
   String get errorOvertimeHoursRequired =>
@@ -876,8 +875,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Límite máximo de 100 km/h en autopistas interurbanas y mínimo de 60 km/h.';
 
   @override
-  String get ruleTraffic01Penalty =>
-      'Multa máxima de Rp 500.000 o hasta 2 meses de prisión';
+  String get ruleTraffic01Penalty => 'Multa legal o hasta 2 meses de prisión';
 
   @override
   String get ruleTraffic01Explanation =>
@@ -899,8 +897,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Se prohíbe manipular dispositivos móviles o realizar actividades distractoras al volante.';
 
   @override
-  String get ruleTraffic02Penalty =>
-      'Multa máxima de Rp 750.000 o hasta 3 meses de prisión';
+  String get ruleTraffic02Penalty => 'Multa legal o hasta 3 meses de prisión';
 
   @override
   String get ruleTraffic02Explanation =>
@@ -924,7 +921,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get ruleTraffic03Penalty =>
-      'Sin licencia: multa máx. Rp 1.000.000; Sin matrícula: multa máx. Rp 500.000';
+      'Multa legal por conducir sin licencia o permiso de circulación vigente';
 
   @override
   String get ruleTraffic03Explanation =>
@@ -947,8 +944,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Los motociclistas deben circular con la luz delantera encendida tanto de día como de noche.';
 
   @override
-  String get ruleTraffic04Penalty =>
-      'Multa máxima de Rp 100.000 o hasta 15 días de arresto';
+  String get ruleTraffic04Penalty => 'Multa legal o hasta 15 días de arresto';
 
   @override
   String get ruleTraffic04Explanation =>
@@ -970,8 +966,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Conductores y acompañantes de motocicletas deben usar cascos certificados bajo norma SNI.';
 
   @override
-  String get ruleTraffic05Penalty =>
-      'Multa máxima de Rp 250.000 o hasta 1 mes de arresto';
+  String get ruleTraffic05Penalty => 'Multa legal o hasta 1 mes de arresto';
 
   @override
   String get ruleTraffic05Explanation =>
@@ -994,8 +989,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Queda estrictamente prohibido circular en dirección contraria al flujo establecido.';
 
   @override
-  String get ruleTraffic06Penalty =>
-      'Multa máxima de Rp 500.000 o hasta 2 meses de prisión';
+  String get ruleTraffic06Penalty => 'Multa legal o hasta 2 meses de prisión';
 
   @override
   String get ruleTraffic06Explanation =>
@@ -1018,8 +1012,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Los vehículos privados no pueden circular ni invadir carriles exclusivos de transporte público.';
 
   @override
-  String get ruleTraffic07Penalty =>
-      'Multa máxima de Rp 500.000 o hasta 2 meses de prisión';
+  String get ruleTraffic07Penalty => 'Multa legal o hasta 2 meses de prisión';
 
   @override
   String get ruleTraffic07Explanation =>
@@ -1042,8 +1035,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Los vehículos deben cumplir con los límites legales de decibelios y aptitud técnica para circular.';
 
   @override
-  String get ruleTraffic08Penalty =>
-      'Multa máxima de Rp 250.000 o hasta 1 mes de arresto';
+  String get ruleTraffic08Penalty => 'Multa legal o hasta 1 mes de arresto';
 
   @override
   String get ruleTraffic08Explanation =>
@@ -1151,7 +1143,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get ruleLabor04Donts =>
-      'Firmar cartas de renuncia voluntaria forzadas que anulen el derecho a indemnización\nAceptar liquidaciones por debajo de los baremos mínimos del Decreto PP 35/2021';
+      'Firmar cartas de renuncia voluntaria forzadas que anulen el derecho a indemnización\nAceptar liquidaciones por debajo de los mínimos legales establecidos';
 
   @override
   String get ruleLabor05Title =>
@@ -1179,7 +1171,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get ruleLabor06Title =>
-      'Afiliación obligatoria a la seguridad social laboral (BPJS)';
+      'Afiliación obligatoria a la seguridad social laboral';
 
   @override
   String get ruleLabor06Summary =>
@@ -1195,7 +1187,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get ruleLabor06Dos =>
-      'Consulte el saldo y vigencia de cotizaciones en la app oficial JMO periódicamente\nDenuncie ante las autoridades si la empresa descuenta cuotas sin ingresarlas en BPJS';
+      'Consulte el saldo y la vigencia de sus cotizaciones en el portal oficial de seguridad social\nDenuncie ante las autoridades laborales si los descuentos salariales no se ingresan';
 
   @override
   String get ruleLabor06Donts =>
@@ -1211,7 +1203,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get rulePrivacy01Penalty =>
-      'Pena de prisión de hasta 2 años y/o multa máxima de Rp 400.000.000';
+      'Pena de prisión de hasta 2 años y/o multa legal';
 
   @override
   String get rulePrivacy01Explanation =>
@@ -1283,7 +1275,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get rulePrivacy04Penalty =>
-      'Pena de prisión de hasta 5 años y/o multa de hasta Rp 5.000.000.000';
+      'Pena de prisión de hasta 5 años y/o multa legal';
 
   @override
   String get rulePrivacy04Explanation =>
@@ -1307,7 +1299,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get rulePrivacy05Penalty =>
-      'Pena de prisión de hasta 6 años y/o multa máxima de Rp 1.000.000.000';
+      'Pena de prisión de hasta 6 años y/o multa legal';
 
   @override
   String get rulePrivacy05Explanation =>
@@ -1331,7 +1323,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get ruleConsumer01Penalty =>
-      'Pena de prisión de hasta 5 años o multa máxima de Rp 2.000.000.000';
+      'Pena de prisión de hasta 5 años o multa legal';
 
   @override
   String get ruleConsumer01Explanation =>
@@ -1355,7 +1347,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get ruleConsumer02Penalty =>
-      'Pena de prisión de hasta 5 años o multa máxima de Rp 2.000.000.000';
+      'Pena de prisión de hasta 5 años o multa legal';
 
   @override
   String get ruleConsumer02Explanation =>
@@ -1379,7 +1371,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get ruleConsumer03Penalty =>
-      'Pena de prisión de hasta 5 años o multa máxima de Rp 2.000.000.000';
+      'Pena de prisión de hasta 5 años o multa legal';
 
   @override
   String get ruleConsumer03Explanation =>
@@ -1403,7 +1395,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get ruleConsumer04Penalty =>
-      'Pena de prisión de hasta 5 años o multa máxima de Rp 2.000.000.000';
+      'Pena de prisión de hasta 5 años o multa legal';
 
   @override
   String get ruleConsumer04Explanation =>
@@ -1475,7 +1467,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get ruleSafety03Penalty =>
-      'Multas individuales de hasta Rp 50.000.000 o arresto de hasta 6 meses según ordenanza local';
+      'Multas individuales legales o arresto de hasta 6 meses según ordenanza local';
 
   @override
   String get ruleSafety03Explanation =>
@@ -1523,7 +1515,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get ruleEthics01Penalty =>
-      'Prisión perpetua o de 4 a 20 años y multas de hasta Rp 1.000.000.000';
+      'Prisión perpetua o de 4 a 20 años y multas legales';
 
   @override
   String get ruleEthics01Explanation =>
@@ -1718,7 +1710,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String copyOvertimeSummary(String salary, String hours, String pay) {
-    return 'Simulación de horas extra RuleBook\nSalario: $salary\nHoras: $hours\nPago estimado: $pay\nBase: PP 35/2021';
+    return 'Simulación de horas extra RuleBook\nSalario: $salary\nHoras: $hours\nPago estimado: $pay\nBase: Reglamento 35/2021';
   }
 
   @override
@@ -1923,4 +1915,13 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get cyberGuideIllegalAccess =>
       'Secuestrar la cuenta de WhatsApp, redes sociales o correo electrónico de otra persona constituye delito de acceso ilegal.';
+
+  @override
+  String get localeGerman => 'Deutsch';
+
+  @override
+  String get localeFrench => 'Français';
+
+  @override
+  String get localePolish => 'Polski';
 }

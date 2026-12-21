@@ -1,6 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import '../../core/ai/assistant_sheet.dart';
+import '../../core/ai/offline_rag_engine.dart';
+import '../../core/ai/platform_llm_bridge.dart';
+import '../../core/ml/platform_ml_bridge.dart';
+import '../../core/ml/rule_ocr_query_extractor.dart';
 import '../../core/models/rule_category.dart';
 import '../../core/providers/app_providers.dart';
 import '../../core/router/app_router.dart';
@@ -101,6 +106,44 @@ class _CatalogScreenState extends ConsumerState<CatalogScreen> {
           ],
         ),
         actions: [
+          if (PlatformLlmBridge.instance.isSupported)
+            IconButton(
+              tooltip: 'Tanya Asisten Pasal (AI)',
+              icon: const Icon(Icons.auto_awesome),
+              onPressed: () {
+                final corpus = rules
+                    .map(
+                      (r) => RagDocument(
+                        id: r.id,
+                        title: r.title,
+                        body: r.summary,
+                        tags: [r.category.name],
+                      ),
+                    )
+                    .toList();
+                OfflineAssistantSheet.show(
+                  context,
+                  title: 'Asisten RuleBook (Offline)',
+                  systemHint: 'Kamu asisten regulasi dan SOP offline RuleBook.',
+                  corpus: corpus,
+                  suggestions: const ['Batas kecepatan jalan tol', 'SOP darurat'],
+                );
+              },
+            ),
+          if (PlatformMlBridge.instance.isSupported)
+            IconButton(
+              tooltip: 'Snap & Search (OCR)',
+              icon: const Icon(Icons.document_scanner_outlined),
+              onPressed: () async {
+                final rawText =
+                    await PlatformMlBridge.instance.scanAndRecognizeText();
+                if (rawText == null || rawText.trim().isEmpty || !mounted) {
+                  return;
+                }
+                final extracted = RuleOcrQueryExtractor.extractQuery(rawText);
+                if (extracted.isNotEmpty) _setQuery(extracted);
+              },
+            ),
           IconButton(
             tooltip: l10n.settingsAndPrivacy,
             icon: AppIcon(AppIconData.settings, size: 22, color: c.textPrimary),

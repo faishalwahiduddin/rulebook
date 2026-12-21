@@ -308,10 +308,10 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get overtimeLegalBasis =>
-      '法律依据：2021 年第 35 号 PP 第 26-31 条。每小时工资的计算方式为1/173 x 月工资（基本工资+固定津贴）。';
+      '法律依据：2021年第35号政府条例第26-31条。每小时工资按月工资（基本工资+固定津贴）的1/173计算。';
 
   @override
-  String get monthlyBasicSalaryRp => '每月基本工资 (Rp)';
+  String get monthlyBasicSalaryRp => '每月基本工资';
 
   @override
   String get totalOvertimeHours => '总加班时间';
@@ -329,7 +329,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get estimatedOvertimePay => '必须支付预计加班工资';
 
   @override
-  String get overtimeRateHoliday => '法定节假日加班费率 (PP 35/2021)';
+  String get overtimeRateHoliday => '法定节假日加班费率（2021年第35号条例）';
 
   @override
   String get overtimeRateRegular => '正常工作日加班费（第一小时 1.5 倍，下一小时 2 倍）';
@@ -348,10 +348,10 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get severanceLegalBasis =>
-      '根据 PP No. 35/2021 jo 的官方遣散费计算器。创造就业法没有。 6/2023。计算遣散费 (UP)、长期服务奖 (UPMK) 和更换权 (UPH)。';
+      '依据2021年第35号政府条例及劳动法的官方遣散费计算器，计算遣散费、长期服务奖和替代权利金。';
 
   @override
-  String get basicSalaryFixedAllowance => '基本工资 + 固定津贴 (Rp)';
+  String get basicSalaryFixedAllowance => '基本工资 + 固定津贴';
 
   @override
   String get serviceExtraMonths => '超额（月）';
@@ -373,7 +373,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get thrLegalBasis =>
-      '法律依据：人力部长条例第 6/2016 jo 号。 PP 36/2021。工作期限>=12个月=1个月全薪。工作期限1至1 12个月按比例计算（按比例分配）。';
+      '法律依据：人力部2016年第6号条例及2021年第36号条例。工作满12个月=1个月全薪；1至11个月按比例计算。';
 
   @override
   String get monthlyNetWage => '每月净工资（基本工资+固定津贴）';
@@ -1064,7 +1064,7 @@ class AppLocalizationsZh extends AppLocalizations {
       '误认为合同制短期员工没有任何离职金或补偿权益\n针对常设性固定工作岗位无休止违规使用短期合同工';
 
   @override
-  String get ruleLabor06Title => '用人单位强制缴纳法定工伤与社会保险（BPJS）';
+  String get ruleLabor06Title => '用人单位强制缴纳法定工伤与社会保险';
 
   @override
   String get ruleLabor06Summary => '用人单位必须依法将全体员工纳入劳动社保系统，投保工伤、人身意外、养老金及退休金计划。';
@@ -1116,7 +1116,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get rulePrivacy02Explanation =>
-      '个人数据保护法（UU PDP）保障数据主体获取副本、纠正差错、限制自动化处理及因企业或公共机构泄露个人数据造成损失时依法索赔的权利。';
+      '《个人数据保护法》保障数据主体获取副本、纠正差错、限制自动化处理及因企业或公共机构泄露个人数据造成损失时依法索赔的权利。';
 
   @override
   String get rulePrivacy02Dos =>
@@ -1552,7 +1552,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String copyOvertimeSummary(String salary, String hours, String pay) {
-    return 'RuleBook 加班模拟\n工资：$salary\n工时：$hours\n预计加班费：$pay\n依据：PP 35/2021';
+    return 'RuleBook 加班模拟\n工资：$salary\n工时：$hours\n预计加班费：$pay\n依据：2021年第35号条例';
   }
 
   @override
@@ -1724,4 +1724,13 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get cyberGuideIllegalAccess => '盗取他人 WhatsApp、社交媒体或电子邮件账户属于非法入侵犯罪。';
+
+  @override
+  String get localeGerman => 'Deutsch';
+
+  @override
+  String get localeFrench => 'Français';
+
+  @override
+  String get localePolish => 'Polski';
 }

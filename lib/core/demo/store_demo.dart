@@ -85,4 +85,16 @@ const _notes = {
     'Recordatorio: revisar el límite indicado antes de entrar a la autopista urbana.',
     'Volver a revisar con RR. HH. las horas extra del mes pasado, unas 2 horas de diferencia.',
   ],
+  'de': [
+    'Hinweis: Vor der Auffahrt auf die Stadtautobahn Tempolimit-Schilder prüfen.',
+    'Überstunden vom letzten Monat mit der Personalabteilung abgleichen, ca. 2 Std. Differenz.',
+  ],
+  'fr': [
+    'Rappel : vérifier la limitation affichée avant d’entrer sur la voie rapide urbaine.',
+    'Revérifier les heures supplémentaires du mois dernier avec les RH, environ 2 h d’écart.',
+  ],
+  'pl': [
+    'Przypomnienie: sprawdź znak ograniczenia prędkości przed wjazdem na trasę szybkiego ruchu.',
+    'Zweryfikuj z działem kadr nadgodziny z zeszłego miesiąca, różnica ok. 2 godzin.',
+  ],
 };

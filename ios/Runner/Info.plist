@@ -8,6 +8,8 @@
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
 	<string>RuleBook</string>
+	<key>NSCameraUsageDescription</key>
+	<string>RuleBook uses the camera on-device to scan signs or regulation documents and search matching rules.</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>

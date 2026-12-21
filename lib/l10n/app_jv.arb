@@ -566,5 +566,8 @@
   "cyberRefIllegalAccess": "UU No. 11/2008 jo. UU 1/2024 Pasal 30 jo. Pasal 46",
   "cyberDescIllegalAccess": "Ngakses sistem utawa akun wong liya tanpa hak kanthi nerobos utawa nglanggar pengamanan sandi/OTP.",
   "cyberExemptIllegalAccess": "Kajaba ethical hacker kanthi idin tinulis resmi saka pengelola sistem.",
-  "cyberGuideIllegalAccess": "Mbajak akun WhatsApp, media sosial, utawa email wong liya kalebu pidana peretasan akses ilegal."
+  "cyberGuideIllegalAccess": "Mbajak akun WhatsApp, media sosial, utawa email wong liya kalebu pidana peretasan akses ilegal.",
+  "localeGerman": "Deutsch",
+  "localeFrench": "Français",
+  "localePolish": "Polski"
 }

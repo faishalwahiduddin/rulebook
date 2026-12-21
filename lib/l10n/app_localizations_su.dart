@@ -1881,4 +1881,13 @@ class AppLocalizationsSu extends AppLocalizations {
   @override
   String get cyberGuideIllegalAccess =>
       'Ngabajak akun WhatsApp, média sosial, atawa surélék batur kaasup pidana parétasan aksés ilégal.';
+
+  @override
+  String get localeGerman => 'Deutsch';
+
+  @override
+  String get localeFrench => 'Français';
+
+  @override
+  String get localePolish => 'Polski';
 }

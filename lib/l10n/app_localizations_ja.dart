@@ -309,10 +309,10 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get overtimeLegalBasis =>
-      '法的根拠: 2021 年 PP No. 35、第 26 条から第 31 条。時給は1/173×月給（基本給＋固定手当）で計算します。';
+      '法的根拠: 2021年政令第35号第26条〜第31条。時給は1/173×月給（基本給＋固定手当）で計算します。';
 
   @override
-  String get monthlyBasicSalaryRp => '月額基本給 (Rp)';
+  String get monthlyBasicSalaryRp => '月額基本給';
 
   @override
   String get totalOvertimeHours => '総残業時間';
@@ -330,7 +330,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get estimatedOvertimePay => '推定時間外賃金は支払わなければなりません';
 
   @override
-  String get overtimeRateHoliday => '公休日の残業率（PP 35/2021）';
+  String get overtimeRateHoliday => '公休日の残業率（政令35/2021）';
 
   @override
   String get overtimeRateRegular => '通常勤務日の残業代（最初の1時間は1.5倍、次の1時間は2倍）';
@@ -349,10 +349,10 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get severanceLegalBasis =>
-      'PP No. 35/2021 jo に基づく公式の退職金計算ツール。雇用創出法 No. 2023 年 6 月。退職金 (UP)、永年勤続賞 (UPMK)、および更新権 (UPH) を計算します。';
+      '2021年政令第35号および労働法に基づく公式退職金計算ツール。退職金、勤続功労金、権利補償金を計算します。';
 
   @override
-  String get basicSalaryFixedAllowance => '基本給＋固定手当（Rp）';
+  String get basicSalaryFixedAllowance => '基本給＋固定手当';
 
   @override
   String get serviceExtraMonths => '超過料金 (月)';
@@ -374,7 +374,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get thrLegalBasis =>
-      '法的根拠: 労働大臣規則 No. 6/2016 jo。 PP 36/2021。勤務期間 >= 12 か月 = 1 か月分の給与全額。勤務期間1～112ヶ月を按分（日割り計算）します。';
+      '法的根拠: 労働省令2016年第6号および政令2021年第36号。勤務期間12か月以上＝月給1か月分、1〜11か月は月割りで按分計算します。';
 
   @override
   String get monthlyNetWage => '純月給（基本給＋固定手当）';
@@ -860,7 +860,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get ruleTraffic03Summary =>
-      '運転者は有効な運転免許証を所持し、検査時に車検証（STNK）を提示しなければなりません。';
+      '運転者は有効な運転免許証を所持し、検査時に自動車検査証を提示しなければなりません。';
 
   @override
   String get ruleTraffic03Penalty =>
@@ -1093,7 +1093,7 @@ class AppLocalizationsJa extends AppLocalizations {
       '契約社員には退職・満了手当の受給権が一切ないと思い込むこと\n恒常的な通常業務であるにもかかわらず無制限に有期契約を反復更新すること';
 
   @override
-  String get ruleLabor06Title => '公的労働社会保障（BPJS Ketenagakerjaan）加入義務';
+  String get ruleLabor06Title => '公的労働社会保障への加入義務';
 
   @override
   String get ruleLabor06Summary =>
@@ -1596,7 +1596,7 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String copyOvertimeSummary(String salary, String hours, String pay) {
-    return 'RuleBook 残業代シミュレーション\n給与：$salary\n時間：$hours\n残業代見込み：$pay\n根拠：PP 35/2021';
+    return 'RuleBook 残業代シミュレーション\n給与：$salary\n時間：$hours\n残業代見込み：$pay\n根拠：政令35/2021';
   }
 
   @override
@@ -1773,4 +1773,13 @@ class AppLocalizationsJa extends AppLocalizations {
   @override
   String get cyberGuideIllegalAccess =>
       '他人のWhatsApp、SNS、メールアカウントを乗っ取る行為は不正アクセス罪に該当します。';
+
+  @override
+  String get localeGerman => 'Deutsch';
+
+  @override
+  String get localeFrench => 'Français';
+
+  @override
+  String get localePolish => 'Polski';
 }
