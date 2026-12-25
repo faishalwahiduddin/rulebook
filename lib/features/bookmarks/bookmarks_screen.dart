@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
@@ -371,7 +373,7 @@ class _NoteCard extends ConsumerWidget {
                     builder: (ctx) => _ConfirmDeleteNoteDialog(ruleTitle: rule.localizedTitle(l10n)),
                   );
                   if (confirmed == true) {
-                    ref.read(ruleNotesProvider.notifier).deleteNote(rule.id);
+                    unawaited(ref.read(ruleNotesProvider.notifier).deleteNote(rule.id));
                   }
                 },
                 style: TextButton.styleFrom(
