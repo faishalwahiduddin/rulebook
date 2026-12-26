@@ -158,10 +158,14 @@ class _RulebookShareDialogState extends State<RulebookShareDialog> {
           ).showSnackBar(SnackBar(content: Text(l10n.shareRuleCardDownloaded)));
         }
       } else {
-        // ignore: deprecated_member_use
-        await Share.shareXFiles([
-          XFile.fromData(bytes, name: filename, mimeType: 'image/png'),
-        ], text: _shareText(l10n));
+        await SharePlus.instance.share(
+          ShareParams(
+            files: [
+              XFile.fromData(bytes, name: filename, mimeType: 'image/png'),
+            ],
+            text: _shareText(l10n),
+          ),
+        );
       }
     } finally {
       if (mounted) setState(() => _isExporting = false);
