@@ -189,12 +189,12 @@ class AppEmptyState extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             MascotSceneBox(
-              size: 108,
+              size: MediaQuery.sizeOf(context).height < 500 ? 108 : 160,
               accentColor: c.textMuted,
               mascot: Image.asset(
                 'assets/mascot/pose-empty.png',
-                width: 92,
-                height: 92,
+                width: MediaQuery.sizeOf(context).height < 500 ? 92 : 138,
+                height: MediaQuery.sizeOf(context).height < 500 ? 92 : 138,
                 fit: BoxFit.contain,
                 errorBuilder: (context, error, stackTrace) => Container(
                   width: 64,
