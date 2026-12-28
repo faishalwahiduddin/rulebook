@@ -9,7 +9,7 @@
 - **App**: `rulebook` (RuleBook) — RuleBook — Pocket Rules, Regulations & Guidelines: Buku saku aturan digital offline untuk referensi cepat peraturan lalu lintas, hak ketenagakerjaan, etika digital & privasi data, serta SOP penting.
 - **Platform & jalankan**: Flutter Web (Cloudflare Pages `rulebook-faishal` → https://rulebook.faishal.id) + Android + iOS. `flutter run -d chrome` untuk web, `flutter run -d <device>` untuk mobile. applicationId: `id.faishal.rulebook`.
 - **Branch**: `main` = default dan rilis.
-- **Cek**: `flutter analyze && flutter test` sebelum commit — wajib nol peringatan.
+- **Cek**: hanya yang berubah, sekali sebelum commit: `flutter analyze <path yang diubah>` lalu `flutter test <tes terkait>`. Seluruh app (`flutter analyze && flutter test`) hanya sebelum rilis atau bila `pubspec.yaml`, `analysis_options.yaml` atau kode bersama berubah — wajib nol peringatan.
 - **CLI**: `gh-faishal` (remote `faishalwahiduddin/rulebook`) dan `wrangler-faishal` — jangan bare `gh`/`wrangler`/`cf`.
 - `cf-faishal` — CLI resmi Cloudflare (token sama): DNS, setelan zone/SSL, WAF, cache purge, API apa pun. Deploy/dev tetap `wrangler-faishal`. Jangan pakai `cf` polos. Lihat `~/ops/system/tools/cf.md`.
 - **Validasi (§VAL)**: Di setiap project tanpa kecuali, setiap input, form, dan mutation wajib divalidasi di frontend dan backend.
@@ -32,7 +32,7 @@
 ```bash
 flutter run -d chrome                                       # Dev server (web)
 flutter test                                                # Run all tests
-flutter analyze                                             # Static analysis (run before every commit)
+flutter analyze                                             # Seluruh app, sebelum rilis. Per perubahan: flutter analyze <path yang diubah>
 flutter build web --release                                 # Production web build
 flutter build apk --release                                 # Android APK
 flutter build appbundle --release                           # Android App Bundle (Play Store)
