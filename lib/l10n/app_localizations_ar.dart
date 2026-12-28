@@ -156,7 +156,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get summary => 'خلاصة المادة';
 
   @override
-  String get legalBasis => 'الأساس القانوني الرسمي';
+  String get legalBasis => 'الأساس القانوني';
 
   @override
   String get penalties => 'العقوبات والغرامات';
@@ -204,7 +204,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get emergencySteps => 'خطوات التصرف في حالات الطوارئ';
 
   @override
-  String get hotlineContacts => 'أرقام الطوارئ والجهات الرسمية';
+  String get hotlineContacts => 'أرقام الطوارئ وجهات الاتصال';
 
   @override
   String get stepByStep => 'خطوات الإجراء';
@@ -273,7 +273,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get aboutApplication => 'حول التطبيق';
 
   @override
-  String get application => 'طلب';
+  String get application => 'التطبيق';
 
   @override
   String get version => 'إصدار';
@@ -300,7 +300,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get tabProratedThr => 'نسبة THR';
 
   @override
-  String get tabTrafficFine => 'غرامات التذاكر';
+  String get tabTrafficFine => 'غرامات المرور';
 
   @override
   String get tabCyberIteSanctions => 'عقوبات ITE Cyber';
@@ -333,7 +333,7 @@ class AppLocalizationsAr extends AppLocalizations {
       'المضاعف 2x لأول 8 ساعات، 3x الساعة التاسعة، 4x الساعة العاشرة+';
 
   @override
-  String get estimatedOvertimePay => 'يجب دفع أجور العمل الإضافي المقدرة';
+  String get estimatedOvertimePay => 'أجر العمل الإضافي المقدر';
 
   @override
   String get overtimeRateHoliday =>
@@ -358,7 +358,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get severanceLegalBasis =>
-      'حاسبة تعويضات نهاية الخدمة الرسمية وفق اللائحة الحكومية رقم 35/2021 وقانون العمل. تحسب مكافأة نهاية الخدمة ومكافأة الأقدمية وتعويض الحقوق.';
+      'محاكي تعويضات نهاية الخدمة وفق اللائحة الحكومية رقم 35/2021 وقانون العمل. يحسب مكافأة نهاية الخدمة ومكافأة الأقدمية وتعويض الحقوق.';
 
   @override
   String get basicSalaryFixedAllowance =>
@@ -372,8 +372,7 @@ class AppLocalizationsAr extends AppLocalizations {
       'أموال الاستبدال / UPH (الإجازة لم تنته بعد / التكاليف)';
 
   @override
-  String get totalSeverancePayTitle =>
-      'يجب قبول حقوق التعويض الكاملة عن حالات تسريح العمال';
+  String get totalSeverancePayTitle => 'إجمالي تعويض إنهاء الخدمة المقدر';
 
   @override
   String get severancePayLabel => 'مكافأة نهاية الخدمة';
@@ -426,7 +425,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get trafficLegalBasis =>
-      'الأساس القانوني: القانون رقم. قانون رقم (22) لسنة 2009 في شأن حركة المرور والنقل على الطرق القيم الدقيقة التالية هي الحد الأقصى لغرامات المحكمة على مخالفات المرور الجنائية.';
+      'الأساس القانوني: القانون رقم 22 لسنة 2009 بشأن المرور والنقل البري. تمثل المبالغ التالية الحد الأقصى للغرامات القضائية لمخالفات المرور.';
 
   @override
   String get totalEstimatedMaxFine => 'إجمالي الحد الأقصى للغرامات المقدرة';
@@ -440,7 +439,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get iteLegalBasis =>
-      'الأساس القانوني: قانون ITE رقم. قانون رقم (1) لسنة 2024 وقانون PDP رقم. قانون رقم 27 لسنة 2022. التمييز بين جرائم الشكوى المطلقة (التلوث) والجرائم العادية (الاحتيال والخدع السيبرانية).';
+      'الأساس القانوني: قانون المعاملات الإلكترونية رقم 1 لسنة 2024 وقانون حماية البيانات الشخصية رقم 27 لسنة 2022. يميز بين جرائم الشكوى المطلقة (التشهير) والجرائم العادية (الاحتيال السيبراني/الأخبار الكاذبة).';
 
   @override
   String get complaintOffenseOnly =>
@@ -453,13 +452,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get ordinaryOffense => 'جريمة عادية';
 
   @override
-  String get maxPrison => 'سجن ماكس.';
+  String get maxPrison => 'أقصى سجن';
 
   @override
   String get yearsUnit => 'سنة';
 
   @override
-  String get maxFine => 'ماكس فاين';
+  String get maxFine => 'أقصى غرامة';
 
   @override
   String get legalTips => 'نصائح قانونية';
@@ -480,7 +479,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get removeBookmark => 'إزالة من المحفوظات';
 
   @override
-  String get officialPenaltyOrRight => 'العقوبات/الحقوق الرسمية';
+  String get officialPenaltyOrRight => 'العقوبات / الحقوق';
 
   @override
   String get summaryExplanation => 'شرح الملخص';
@@ -519,7 +518,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get sopBanner =>
-      'الدليل الرسمي خطوة بخطوة عند مواجهة المواقف الحرجة: مخالفات السرعة، وتسريح العمال من جانب واحد، والبضائع التالفة، وتسرب البيانات، وحوادث العمل.';
+      'دليل عملي خطوة بخطوة للمواقف الحرجة: مخالفات المرور، والفصل التعسفي، والبضائع التالفة، وتسرب البيانات، وحوادث العمل.';
 
   @override
   String get noSopForCategory => 'لا يوجد إجراء تشغيلي موحد (SOP) لهذه الفئة';
@@ -540,7 +539,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get sopSummaryCopied => 'تم نسخ ملخص SOP بنجاح!';
 
   @override
-  String get officialSop => 'إجراءات التشغيل القياسية الرسمية';
+  String get officialSop => 'دليل الإجراءات (SOP)';
 
   @override
   String get situation => 'الموقف';

@@ -156,7 +156,7 @@ class AppLocalizationsSu extends AppLocalizations {
   String get summary => 'Ringkesan Pokok';
 
   @override
-  String get legalBasis => 'Dadasar Hukum Resmi';
+  String get legalBasis => 'Dadasar Hukum';
 
   @override
   String get penalties => 'Hukuman & Denda';
@@ -177,7 +177,7 @@ class AppLocalizationsSu extends AppLocalizations {
   String get selectViolation => 'Pilih Jinis Pelanggaran';
 
   @override
-  String get maximumFine => 'Denda Maksimal Resmi';
+  String get maximumFine => 'Denda Maksimal';
 
   @override
   String get imprisonment => 'Kurungan Maksimal';
@@ -204,7 +204,7 @@ class AppLocalizationsSu extends AppLocalizations {
   String get emergencySteps => 'Lengkah Tindakan Gawat Darurat';
 
   @override
-  String get hotlineContacts => 'Hotline & Kontak Resmi';
+  String get hotlineContacts => 'Hotline & Kontak Darurat';
 
   @override
   String get stepByStep => 'Lengkah Prosedur';
@@ -300,7 +300,7 @@ class AppLocalizationsSu extends AppLocalizations {
   String get tabProratedThr => 'Prorata THR';
 
   @override
-  String get tabTrafficFine => 'Denda tikét';
+  String get tabTrafficFine => 'Denda Tilang';
 
   @override
   String get tabCyberIteSanctions => 'Sanksi Siber ITE';
@@ -348,7 +348,7 @@ class AppLocalizationsSu extends AppLocalizations {
   String get totalHoursLabel => 'Total Jam';
 
   @override
-  String get hoursUnit => 'tabuh';
+  String get hoursUnit => 'jam';
 
   @override
   String get overtimeCopiedSuccess =>
@@ -356,7 +356,7 @@ class AppLocalizationsSu extends AppLocalizations {
 
   @override
   String get severanceLegalBasis =>
-      'Kalkulator Bayaran Pesangon Resmi nurutkeun PP No. 35/2021 jo. UU Cipta Kerja No. 6/2023. Ngitung Gaji Pesangon (UP), Penghargaan Jasa Panjang (UPMK), & Hak Panggantian (UPH).';
+      'Simulasi Pesangon nurutkeun PP No. 35/2021 jo. UU Cipta Kerja No. 6/2023. Ngitung Uang Pesangon (UP), UPMK, & Hak Panggantian (UPH).';
 
   @override
   String get basicSalaryFixedAllowance => 'Gaji Pokok + Tunjangan Tetap (Rp)';
@@ -366,7 +366,7 @@ class AppLocalizationsSu extends AppLocalizations {
 
   @override
   String get uphCompensation =>
-      'Duit Panggantian / UPH (Cirebon teu acan kadaluwarsa / biaya)';
+      'Duit Panggantian / UPH (Cuti can béak / biaya)';
 
   @override
   String get totalSeverancePayTitle =>
@@ -410,7 +410,7 @@ class AppLocalizationsSu extends AppLocalizations {
   String get thrMonthsNeeded => 'Eusian mangsa gawé anjeun, minimal 1 bulan';
 
   @override
-  String get thrDeadlineDetail => 'Wates ahir mayar: H-7 poé ngawih';
+  String get thrDeadlineDetail => 'Wates ahir mayar: H-7 poé raya';
 
   @override
   String get thrCashOnlyDetail => 'Kudu dibayar maké duit, lain barang';
@@ -438,7 +438,7 @@ class AppLocalizationsSu extends AppLocalizations {
 
   @override
   String get iteLegalBasis =>
-      'Dasar Hukum: UU ITE No. 1 Taun 2024 & UU PDP No. 27 Taun 2022. Bédakeun antara pelanggaran keluhan mutlak (polusi) jeung pelanggaran biasa (penipuan cyber/hoax).';
+      'Dasar Hukum: UU ITE No. 1 Taun 2024 & UU PDP No. 27 Taun 2022. Ngabédakeun delik aduan mutlak (pencemaran ngaran hadé) jeung delik biasa (panipuan siber/hoaks).';
 
   @override
   String get complaintOffenseOnly =>
@@ -457,7 +457,7 @@ class AppLocalizationsSu extends AppLocalizations {
   String get yearsUnit => 'Yr';
 
   @override
-  String get maxFine => 'Max Rupa';
+  String get maxFine => 'Denda Maks.';
 
   @override
   String get legalTips => 'Tips légal';
@@ -478,7 +478,7 @@ class AppLocalizationsSu extends AppLocalizations {
   String get removeBookmark => 'Pupus tina simpenan';
 
   @override
-  String get officialPenaltyOrRight => 'Sanksi resmi / Hak';
+  String get officialPenaltyOrRight => 'Sanksi / Hak';
 
   @override
   String get summaryExplanation => 'Intisari Katerangan';
@@ -537,7 +537,7 @@ class AppLocalizationsSu extends AppLocalizations {
   String get sopSummaryCopied => 'Ringkesan SOP hasil disalin!';
 
   @override
-  String get officialSop => 'SOP RESMI';
+  String get officialSop => 'PANDUAN SOP';
 
   @override
   String get situation => 'Kaayaan';

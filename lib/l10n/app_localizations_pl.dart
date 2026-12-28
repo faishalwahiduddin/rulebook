@@ -156,7 +156,7 @@ class AppLocalizationsPl extends AppLocalizations {
   String get summary => 'Podsumowanie';
 
   @override
-  String get legalBasis => 'Oficjalna podstawa prawna';
+  String get legalBasis => 'Podstawa prawna';
 
   @override
   String get penalties => 'Sankcje i grzywny';
@@ -205,7 +205,7 @@ class AppLocalizationsPl extends AppLocalizations {
   String get emergencySteps => 'Kroki postępowania krok po kroku';
 
   @override
-  String get hotlineContacts => 'Oficjalne telefony alarmowe';
+  String get hotlineContacts => 'Telefony alarmowe';
 
   @override
   String get stepByStep => 'Etapy działania';
@@ -539,7 +539,7 @@ class AppLocalizationsPl extends AppLocalizations {
   String get sopSummaryCopied => 'Podsumowanie SOP skopiowane!';
 
   @override
-  String get officialSop => 'OFICJALNA PROCEDURA';
+  String get officialSop => 'PORADNIK SOP';
 
   @override
   String get situation => 'Sytuacja';

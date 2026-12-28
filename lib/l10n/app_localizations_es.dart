@@ -157,7 +157,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get summary => 'Resumen Principal';
 
   @override
-  String get legalBasis => 'Base Legal Oficial';
+  String get legalBasis => 'Base Legal';
 
   @override
   String get penalties => 'Sanciones Penales y Multas';
@@ -178,7 +178,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get selectViolation => 'Selecciona el Tipo de Infracción';
 
   @override
-  String get maximumFine => 'Multa Máxima Oficial';
+  String get maximumFine => 'Multa Máxima';
 
   @override
   String get imprisonment => 'Pena de Prisión Máxima';
@@ -205,7 +205,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get emergencySteps => 'Pasos de Actuación ante Emergencias';
 
   @override
-  String get hotlineContacts => 'Líneas de Atención y Contactos Oficiales';
+  String get hotlineContacts => 'Líneas de Atención y Contactos de Emergencia';
 
   @override
   String get stepByStep => 'Pasos del Procedimiento';
@@ -274,7 +274,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get aboutApplication => 'Acerca de la aplicación';
 
   @override
-  String get application => 'Solicitud';
+  String get application => 'Aplicación';
 
   @override
   String get version => 'Versión';
@@ -301,7 +301,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get tabProratedThr => 'THR prorrateado';
 
   @override
-  String get tabTrafficFine => 'Multas de entradas';
+  String get tabTrafficFine => 'Multas de tráfico';
 
   @override
   String get tabCyberIteSanctions => 'Sanciones cibernéticas de ITE';
@@ -335,8 +335,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Multiplicador 2x durante las primeras 8 horas, 3x 9.ª hora, 4x 10.ª hora+';
 
   @override
-  String get estimatedOvertimePay =>
-      'Se deben pagar los salarios estimados por horas extras';
+  String get estimatedOvertimePay => 'Pago estimado por horas extras';
 
   @override
   String get overtimeRateHoliday =>
@@ -361,7 +360,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get severanceLegalBasis =>
-      'Calculadora oficial de indemnización por despido según el Reglamento n.º 35/2021 y la Ley Laboral. Calcula indemnización, prima de antigüedad y compensación de derechos.';
+      'Simulador de indemnización por despido según el Reglamento n.º 35/2021 y la Ley Laboral. Calcula indemnización, prima de antigüedad y compensación de derechos.';
 
   @override
   String get basicSalaryFixedAllowance => 'Salario Básico + Asignación Fija';
@@ -374,8 +373,7 @@ class AppLocalizationsEs extends AppLocalizations {
       'Dinero de Reemplazo / UPH (La licencia aún no ha vencido / costos)';
 
   @override
-  String get totalSeverancePayTitle =>
-      'Deben aceptarse los derechos de compensación total por despidos';
+  String get totalSeverancePayTitle => 'Compensación total estimada por despido';
 
   @override
   String get severancePayLabel => 'indemnización por despido';
@@ -445,7 +443,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get iteLegalBasis =>
-      'Base Legal: Ley ITE núm. 1 de 2024 y Ley PDP núm. 27 de 2022. Distinguir entre delitos de denuncia absoluta (contaminación) y delitos comunes (ciberfraude/bulos).';
+      'Base legal: Ley ITE n.º 1 de 2024 y Ley PDP n.º 27 de 2022. Distingue delitos perseguibles a instancia de parte (difamación) y delitos públicos (ciberfraude/bulos).';
 
   @override
   String get complaintOffenseOnly =>
@@ -485,7 +483,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get removeBookmark => 'Quitar de guardados';
 
   @override
-  String get officialPenaltyOrRight => 'Sanciones/Derechos Oficiales';
+  String get officialPenaltyOrRight => 'Sanciones y Derechos';
 
   @override
   String get summaryExplanation => 'Explicación del resumen';
@@ -523,7 +521,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get sopBanner =>
-      'La guía oficial paso a paso ante situaciones críticas: multas por exceso de velocidad, despidos unilaterales, mercancías dañadas, filtración de datos y accidentes laborales.';
+      'Guía práctica paso a paso ante situaciones críticas: controles de tráfico, despidos unilaterales, productos defectuosos, filtración de datos y accidentes laborales.';
 
   @override
   String get noSopForCategory => 'No hay SOP para esta categoría';
@@ -544,7 +542,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get sopSummaryCopied => '¡El resumen del SOP se copió correctamente!';
 
   @override
-  String get officialSop => 'POE OFICIAL';
+  String get officialSop => 'GUÍA POE';
 
   @override
   String get situation => 'Situación';

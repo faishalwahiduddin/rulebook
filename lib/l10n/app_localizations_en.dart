@@ -156,7 +156,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get summary => 'Key Summary';
 
   @override
-  String get legalBasis => 'Official Legal Basis';
+  String get legalBasis => 'Legal Basis';
 
   @override
   String get penalties => 'Sanctions & Fines';
@@ -177,7 +177,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get selectViolation => 'Select Violation Type';
 
   @override
-  String get maximumFine => 'Official Maximum Fine';
+  String get maximumFine => 'Maximum Fine';
 
   @override
   String get imprisonment => 'Maximum Imprisonment';
@@ -204,7 +204,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get emergencySteps => 'Step-by-Step Emergency Actions';
 
   @override
-  String get hotlineContacts => 'Official Emergency Hotlines';
+  String get hotlineContacts => 'Emergency Hotlines';
 
   @override
   String get stepByStep => 'Action Steps';
@@ -293,16 +293,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get tabOvertimePay => 'Overtime Pay';
 
   @override
-  String get tabSeverancePay => 'Layoff severance pay';
+  String get tabSeverancePay => 'Severance Pay';
 
   @override
   String get tabProratedThr => 'Prorated THR';
 
   @override
-  String get tabTrafficFine => 'Ticket Fines';
+  String get tabTrafficFine => 'Traffic Fines';
 
   @override
-  String get tabCyberIteSanctions => 'ITE Cyber ​​Sanctions';
+  String get tabCyberIteSanctions => 'ITE Cyber Sanctions';
 
   @override
   String get tenureMinMonthError =>
@@ -333,7 +333,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Multiplier 2x for first 8 hours, 3x 9th hour, 4x 10th hour+';
 
   @override
-  String get estimatedOvertimePay => 'Estimated Overtime Wages Must be Paid';
+  String get estimatedOvertimePay => 'Estimated Overtime Pay';
 
   @override
   String get overtimeRateHoliday =>
@@ -358,21 +358,20 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get severanceLegalBasis =>
-      'Official Severance Pay Calculator according to Government Regulation No. 35/2021 & Labor Law. Calculates Severance Pay, Long Service Awards, & Replacement Rights.';
+      'Severance pay estimator based on Government Regulation No. 35/2021 & Labor Law. Calculates Severance Pay, Long Service Awards, & Replacement Rights.';
 
   @override
   String get basicSalaryFixedAllowance => 'Basic Salary + Fixed Allowance';
 
   @override
-  String get serviceExtraMonths => 'Overage (Months)';
+  String get serviceExtraMonths => 'Extra Months';
 
   @override
   String get uphCompensation =>
-      'Replacement Money / UPH (Leave has not yet expired / costs)';
+      'Rights Compensation / UPH (Unused leave & costs)';
 
   @override
-  String get totalSeverancePayTitle =>
-      'Total Compensation Rights for Layoffs Must Be Accepted';
+  String get totalSeverancePayTitle => 'Total Estimated Severance Compensation';
 
   @override
   String get severancePayLabel => 'Severance pay';
@@ -425,7 +424,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get trafficLegalBasis =>
-      'Legal Basis: Law no. 22 of 2009 concerning Road Traffic and Transportation. The following fine values ​​are the maximum court fines for criminal traffic tickets.';
+      'Legal Basis: Law No. 22 of 2009 on Road Traffic and Transportation. Values below reflect statutory maximum court fines.';
 
   @override
   String get totalEstimatedMaxFine => 'Total Estimated Maximum Fines';
@@ -439,7 +438,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get iteLegalBasis =>
-      'Legal Basis: ITE Law no. 1 of 2024 & PDP Law no. 27 of 2022. Distinguish between absolute complaint offenses (pollution) and ordinary offenses (cyber fraud/hoaxes).';
+      'Legal Basis: ITE Law No. 1 of 2024 & PDP Law No. 27 of 2022. Distinguishes absolute complaint offenses (defamation) from ordinary offenses (cyber fraud/hoaxes).';
 
   @override
   String get complaintOffenseOnly =>
@@ -479,7 +478,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get removeBookmark => 'Remove from saved';
 
   @override
-  String get officialPenaltyOrRight => 'Official Sanctions/Rights';
+  String get officialPenaltyOrRight => 'Sanctions & Rights';
 
   @override
   String get summaryExplanation => 'Digest Explanation';
@@ -518,7 +517,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get sopBanner =>
-      'The official step-by-step guide when facing critical situations: speeding tickets, unilateral layoffs, damaged goods, data leaks, and work accidents.';
+      'A practical step-by-step guide for critical situations: traffic stops, unilateral layoffs, defective goods, data breaches, and workplace accidents.';
 
   @override
   String get noSopForCategory => 'There is no SOP for this category';
@@ -539,7 +538,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get sopSummaryCopied => 'SOP summary copied successfully!';
 
   @override
-  String get officialSop => 'OFFICIAL SOP';
+  String get officialSop => 'SOP GUIDE';
 
   @override
   String get situation => 'Situation';

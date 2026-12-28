@@ -157,7 +157,7 @@ class AppLocalizationsJv extends AppLocalizations {
   String get summary => 'Ringkesan Inti';
 
   @override
-  String get legalBasis => 'Dhasar Hukum Resmi';
+  String get legalBasis => 'Dhasar Hukum';
 
   @override
   String get penalties => 'Paukuman & Dhendha';
@@ -179,7 +179,7 @@ class AppLocalizationsJv extends AppLocalizations {
   String get selectViolation => 'Pilih Jinis Pelanggaran';
 
   @override
-  String get maximumFine => 'Dhendha Maksimal Resmi';
+  String get maximumFine => 'Dhendha Maksimal';
 
   @override
   String get imprisonment => 'Paukuman Maksimal';
@@ -206,7 +206,7 @@ class AppLocalizationsJv extends AppLocalizations {
   String get emergencySteps => 'Langkah Tumindak Gawat Darurat';
 
   @override
-  String get hotlineContacts => 'Hotline & Kontak Resmi';
+  String get hotlineContacts => 'Hotline & Kontak Darurat';
 
   @override
   String get stepByStep => 'Langkah Tumindak';
@@ -302,7 +302,7 @@ class AppLocalizationsJv extends AppLocalizations {
   String get tabProratedThr => 'Prorata THR';
 
   @override
-  String get tabTrafficFine => 'Denda Tiket';
+  String get tabTrafficFine => 'Dhendha Tilang';
 
   @override
   String get tabCyberIteSanctions => 'Sanksi Siber ITE';
@@ -358,7 +358,7 @@ class AppLocalizationsJv extends AppLocalizations {
 
   @override
   String get severanceLegalBasis =>
-      'Kalkulator Pembayaran Pesangon Resmi miturut PP No. 35/2021 jo. UU Cipta Kerja No. 6/2023. Menghitung Upah Pesangon (UP), Long Service Awards (UPMK), & Hak Ganti (UPH).';
+      'Simulasi Pesangon miturut PP No. 35/2021 jo. UU Cipta Kerja No. 6/2023. Ngitung Uang Pesangon (UP), UPMK, & Hak Ganti (UPH).';
 
   @override
   String get basicSalaryFixedAllowance => 'Gaji Pokok + Tunjangan Tetap (Rp)';
@@ -368,14 +368,14 @@ class AppLocalizationsJv extends AppLocalizations {
 
   @override
   String get uphCompensation =>
-      'Uang Ganti / UPH (Cire durung kadaluwarsa / biaya)';
+      'Uang Ganti / UPH (Cuti durung entèk / biaya)';
 
   @override
   String get totalSeverancePayTitle =>
       'Total Hak Ganti Rugi kanggo PHK Kudu Ditampa';
 
   @override
-  String get severancePayLabel => 'Pesen mbayar';
+  String get severancePayLabel => 'Uang Pesangon';
 
   @override
   String get upmkPayLabel => 'Dhuwit Award Long Service';
@@ -440,7 +440,7 @@ class AppLocalizationsJv extends AppLocalizations {
 
   @override
   String get iteLegalBasis =>
-      'Dasar Hukum: UU ITE No. 1 Tahun 2024 & UU PDP No. 27 taun 2022. Mbedakake antarane pelanggaran pengaduan absolut (polusi) lan pelanggaran biasa (penipuan siber/hoax).';
+      'Dasar Hukum: UU ITE No. 1 Taun 2024 & UU PDP No. 27 Taun 2022. Mbedakake delik aduan absolut (pencemaran jeneng apik) lan delik biasa (penipuan siber/hoaks).';
 
   @override
   String get complaintOffenseOnly =>
@@ -459,7 +459,7 @@ class AppLocalizationsJv extends AppLocalizations {
   String get yearsUnit => 'Yr';
 
   @override
-  String get maxFine => 'Maks apik';
+  String get maxFine => 'Dhendha Maks.';
 
   @override
   String get legalTips => 'Tips Legal';
@@ -480,7 +480,7 @@ class AppLocalizationsJv extends AppLocalizations {
   String get removeBookmark => 'Busak saka simpenan';
 
   @override
-  String get officialPenaltyOrRight => 'Sanksi Resmi/Hak';
+  String get officialPenaltyOrRight => 'Sanksi / Hak';
 
   @override
   String get summaryExplanation => 'Panjelasan Digest';
@@ -539,7 +539,7 @@ class AppLocalizationsJv extends AppLocalizations {
   String get sopSummaryCopied => 'Ringkesan SOP kasil disalin!';
 
   @override
-  String get officialSop => 'SOP RESMI';
+  String get officialSop => 'PANDHUAN SOP';
 
   @override
   String get situation => 'Kahanan';

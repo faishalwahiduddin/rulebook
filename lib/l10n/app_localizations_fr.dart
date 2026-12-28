@@ -156,7 +156,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get summary => 'Résumé clé';
 
   @override
-  String get legalBasis => 'Base légale officielle';
+  String get legalBasis => 'Base légale';
 
   @override
   String get penalties => 'Sanctions et amendes';
@@ -204,7 +204,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get emergencySteps => 'Mesures d\'urgence étape par étape';
 
   @override
-  String get hotlineContacts => 'Numéros d\'urgence officiels';
+  String get hotlineContacts => 'Numéros d\'urgence';
 
   @override
   String get stepByStep => 'Étapes à suivre';
@@ -478,7 +478,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get removeBookmark => 'Retirer des favoris';
 
   @override
-  String get officialPenaltyOrRight => 'Sanctions / Droits officiels';
+  String get officialPenaltyOrRight => 'Sanctions / Droits';
 
   @override
   String get summaryExplanation => 'Explication synthétique';
@@ -538,7 +538,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get sopSummaryCopied => 'Résumé SOP copié !';
 
   @override
-  String get officialSop => 'PROCÉDURE OFFICIELLE';
+  String get officialSop => 'GUIDE SOP';
 
   @override
   String get situation => 'Situation';

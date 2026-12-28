@@ -156,7 +156,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get summary => 'Ringkasan Intisari';
 
   @override
-  String get legalBasis => 'Dasar Hukum Resmi';
+  String get legalBasis => 'Dasar Hukum';
 
   @override
   String get penalties => 'Sanksi Pidana & Denda';
@@ -177,7 +177,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get selectViolation => 'Pilih Jenis Pelanggaran';
 
   @override
-  String get maximumFine => 'Denda Maksimal Resmi';
+  String get maximumFine => 'Denda Maksimal';
 
   @override
   String get imprisonment => 'Kurungan Maksimal';
@@ -204,7 +204,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get emergencySteps => 'Langkah Demi Langkah Tindakan Darurat';
 
   @override
-  String get hotlineContacts => 'Hotline & Kontak Resmi Terkait';
+  String get hotlineContacts => 'Hotline & Kontak Darurat Terkait';
 
   @override
   String get stepByStep => 'Langkah Prosedur';
@@ -359,7 +359,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get severanceLegalBasis =>
-      'Kalkulator Pesangon Resmi sesuai PP No. 35/2021 jo. UU Cipta Kerja No. 6/2023. Menghitung Uang Pesangon (UP), Penghargaan Masa Kerja (UPMK), & Penggantian Hak (UPH).';
+      'Simulasi Pesangon mengacu pada PP No. 35/2021 jo. UU Cipta Kerja No. 6/2023. Menghitung Uang Pesangon (UP), Penghargaan Masa Kerja (UPMK), & Penggantian Hak (UPH).';
 
   @override
   String get basicSalaryFixedAllowance => 'Gaji Pokok + Tunjangan Tetap (Rp)';
@@ -482,7 +482,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get removeBookmark => 'Hapus dari simpanan';
 
   @override
-  String get officialPenaltyOrRight => 'Sanksi / Hak Resmi';
+  String get officialPenaltyOrRight => 'Sanksi / Hak';
 
   @override
   String get summaryExplanation => 'Penjelasan Intisari';
@@ -520,7 +520,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get sopBanner =>
-      'Panduan langkah-demi-langkah resmi saat menghadapi situasi kritis: razia tilang, PHK sepihak, barang rusak, kebocoran data, dan kecelakaan kerja.';
+      'Panduan langkah-demi-langkah praktis saat menghadapi situasi kritis: razia tilang, PHK sepihak, barang rusak, kebocoran data, dan kecelakaan kerja.';
 
   @override
   String get noSopForCategory => 'Tidak Ada SOP untuk Kategori Ini';
@@ -541,7 +541,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get sopSummaryCopied => 'Ringkasan SOP berhasil disalin!';
 
   @override
-  String get officialSop => 'SOP RESMI';
+  String get officialSop => 'PANDUAN SOP';
 
   @override
   String get situation => 'Situasi';

@@ -156,7 +156,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get summary => '要点总结';
 
   @override
-  String get legalBasis => '官方法律依据';
+  String get legalBasis => '法律依据';
 
   @override
   String get penalties => '刑事制裁与行政罚款';
@@ -177,7 +177,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get selectViolation => '选择违规类型';
 
   @override
-  String get maximumFine => '官方最高罚金';
+  String get maximumFine => '最高罚金';
 
   @override
   String get imprisonment => '最长拘留期限';
@@ -204,7 +204,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get emergencySteps => '紧急情况分步处置要点';
 
   @override
-  String get hotlineContacts => '官方热线与紧急联系方式';
+  String get hotlineContacts => '紧急热线与联系方式';
 
   @override
   String get stepByStep => '操作步骤';
@@ -265,7 +265,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get allBookmarksCleared => '所有书签和笔记数据已被清除。';
 
   @override
-  String get aboutApplication => '关于申请';
+  String get aboutApplication => '关于应用';
 
   @override
   String get application => '应用';
@@ -292,7 +292,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get tabSeverancePay => '裁员遣散费';
 
   @override
-  String get tabProratedThr => '按比例分配的总心率';
+  String get tabProratedThr => '按比例节日津贴 (THR)';
 
   @override
   String get tabTrafficFine => '罚单罚款';
@@ -344,11 +344,11 @@ class AppLocalizationsZh extends AppLocalizations {
   String get hoursUnit => '小时';
 
   @override
-  String get overtimeCopiedSuccess => '加时赛结果已成功复制到剪贴板！';
+  String get overtimeCopiedSuccess => '加班费计算结果已复制到剪贴板！';
 
   @override
   String get severanceLegalBasis =>
-      '依据2021年第35号政府条例及劳动法的官方遣散费计算器，计算遣散费、长期服务奖和替代权利金。';
+      '依据2021年第35号政府条例及劳动法的遣散费模拟器，计算遣散费、长期服务奖和权利补偿金。';
 
   @override
   String get basicSalaryFixedAllowance => '基本工资 + 固定津贴';
@@ -357,7 +357,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get serviceExtraMonths => '超额（月）';
 
   @override
-  String get uphCompensation => '更换钱/UPH（休假尚未到期/费用）';
+  String get uphCompensation => '权利补偿金 / UPH（未休年假等）';
 
   @override
   String get totalSeverancePayTitle => '必须接受裁员的总补偿权';
@@ -423,7 +423,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get iteLegalBasis =>
-      '法律依据：ITE 法。 2024 年第 1 号和 PDP 法第 1 号2022 年第 27 号法令。区分绝对投诉犯罪（污染）和普通犯罪（网络欺诈/恶作剧）。';
+      '法律依据：2024年第1号信息与电子交易法（ITE法）及2022年第27号个人数据保护法（PDP法）。区分绝对亲告罪（诽谤）与公诉罪（网络诈骗/谣言）。';
 
   @override
   String get complaintOffenseOnly => '仅显示投诉罪行（直接受害者）';
@@ -435,13 +435,13 @@ class AppLocalizationsZh extends AppLocalizations {
   String get ordinaryOffense => '普通犯罪';
 
   @override
-  String get maxPrison => '监狱最大。';
+  String get maxPrison => '最长监禁';
 
   @override
   String get yearsUnit => '年';
 
   @override
-  String get maxFine => '马克斯·法恩';
+  String get maxFine => '最高罚款';
 
   @override
   String get legalTips => '法律提示';
@@ -462,7 +462,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get removeBookmark => '从收藏中移除';
 
   @override
-  String get officialPenaltyOrRight => '官方制裁/权利';
+  String get officialPenaltyOrRight => '制裁 / 权利';
 
   @override
   String get summaryExplanation => '摘要说明';
@@ -518,7 +518,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get sopSummaryCopied => 'SOP摘要复制成功！';
 
   @override
-  String get officialSop => '官方标准操作程序';
+  String get officialSop => 'SOP 指南';
 
   @override
   String get situation => '情况';

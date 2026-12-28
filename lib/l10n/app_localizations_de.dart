@@ -205,7 +205,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get emergencySteps => 'Schritt-für-Schritt-Sofortmaßnahmen';
 
   @override
-  String get hotlineContacts => 'Offizielle Notruf- & Meldestellen';
+  String get hotlineContacts => 'Notruf- & Meldestellen';
 
   @override
   String get stepByStep => 'Handlungsschritte';
@@ -543,7 +543,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get sopSummaryCopied => 'SOP-Zusammenfassung kopiert!';
 
   @override
-  String get officialSop => 'OFFIZIELLE SOP';
+  String get officialSop => 'SOP-LEITFADEN';
 
   @override
   String get situation => 'Situation';
