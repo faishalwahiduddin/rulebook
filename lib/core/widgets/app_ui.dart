@@ -277,13 +277,16 @@ AppBar appBar(
   Widget? titleWidget,
   List<Widget>? actions,
 }) {
-  final c = AppColors.of(context);
   return AppBar(
     title: titleWidget ?? (title == null ? null : Text(title)),
     leading: Navigator.of(context).canPop()
         ? IconButton(
             tooltip: MaterialLocalizations.of(context).backButtonTooltip,
-            icon: AppIcon(AppIconData.arrowLeft, size: 22, color: c.textPrimary),
+            icon: const AppIcon(
+              AppIconData.arrowLeft,
+              size: 22,
+              color: Colors.white,
+            ),
             onPressed: () => Navigator.of(context).maybePop(),
           )
         : null,

@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import '../../core/models/rule_item.dart';
 import '../../core/providers/app_providers.dart';
+import '../../core/ui/fleet_loading_view.dart';
 import '../../core/router/app_router.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_icons.dart';
@@ -324,11 +325,7 @@ class _RuleDetailScreenState extends ConsumerState<RuleDetailScreen> {
                             horizontal: AppSpacing.lg),
                       ),
                       child: _isSavingNote
-                          ? const SizedBox(
-                              width: 16,
-                              height: 16,
-                              child: CircularProgressIndicator(strokeWidth: 2),
-                            )
+                          ? const FleetInlineSpinner(color: Colors.white)
                           : Text(l10n.saveNote),
                     ),
                   ],

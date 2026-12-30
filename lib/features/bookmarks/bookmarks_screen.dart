@@ -35,7 +35,6 @@ class _BookmarksScreenState extends ConsumerState<BookmarksScreen> {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     final c = AppColors.of(context);
-    final theme = Theme.of(context);
     final bookmarkedIds = ref.watch(bookmarksProvider);
     final allRules = ref.watch(allRulesProvider);
     final allNotes = ref.watch(ruleNotesProvider);
@@ -55,7 +54,7 @@ class _BookmarksScreenState extends ConsumerState<BookmarksScreen> {
     return Scaffold(
       appBar: AppBar(
         titleSpacing: AppSpacing.lg,
-        title: Text(l10n.savedAndNotes, style: theme.textTheme.titleLarge),
+        title: Text(l10n.savedAndNotes),
       ),
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.start,

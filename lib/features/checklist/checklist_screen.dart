@@ -41,7 +41,7 @@ class _ChecklistScreenState extends ConsumerState<ChecklistScreen> {
     return Scaffold(
       appBar: AppBar(
         titleSpacing: AppSpacing.lg,
-        title: Text(l10n.checklistTitle, style: theme.textTheme.titleLarge),
+        title: Text(l10n.checklistTitle),
       ),
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.start,

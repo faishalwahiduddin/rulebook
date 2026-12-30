@@ -39,7 +39,7 @@ class _SopScreenState extends ConsumerState<SopScreen> {
     return Scaffold(
       appBar: AppBar(
         titleSpacing: AppSpacing.lg,
-        title: Text(l10n.sopEmergencyGuide, style: theme.textTheme.titleLarge),
+        title: Text(l10n.sopEmergencyGuide),
       ),
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.start,

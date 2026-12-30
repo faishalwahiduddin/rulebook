@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import 'package:share_plus/share_plus.dart';
 import '../../../core/ui/spring_sheet.dart';
 
+import '../../../core/ui/fleet_loading_view.dart';
 import '../../../core/models/rule_item.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/app_icons.dart';
@@ -730,14 +731,7 @@ class _RulebookShareDialogState extends State<RulebookShareDialog> {
                           padding: const EdgeInsets.symmetric(vertical: 12),
                         ),
                         icon: _isExporting
-                            ? const SizedBox(
-                                width: 16,
-                                height: 16,
-                                child: CircularProgressIndicator(
-                                  strokeWidth: 2,
-                                  color: Colors.white,
-                                ),
-                              )
+                            ? const FleetInlineSpinner(color: Colors.white)
                             : const Icon(Icons.share_rounded, size: 18),
                         label: Text(
                           _isExporting

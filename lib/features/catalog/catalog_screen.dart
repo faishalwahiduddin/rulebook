@@ -14,7 +14,9 @@ import '../../core/theme/app_numeric.dart';
 import '../../core/theme/app_icons.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/ui/app_scroll.dart';
-import '../../core/ui/press_scale.dart';
+import '../../core/ui/branded_chrome_header.dart';
+import '../../core/ui/rounded_content_sheet.dart';
+import '../../core/ui/single_filter_strip.dart';
 import '../../core/ui/stagger_fade_in.dart';
 import '../../core/widgets/app_ui.dart';
 import '../../l10n/app_localizations.dart';
@@ -69,186 +71,183 @@ class _CatalogScreenState extends ConsumerState<CatalogScreen> {
     final hasFilter =
         query.trim().isNotEmpty || activeCategory != RuleCategory.all;
 
+    final isId = Localizations.localeOf(context).languageCode == 'id';
+    final categoryLabels = RuleCategory.values
+        .map((cat) => cat.localizedShortLabel(l10n))
+        .toList();
+    final selectedCatIndex = RuleCategory.values.indexOf(activeCategory);
+
     return Scaffold(
-      appBar: AppBar(
-        titleSpacing: AppSpacing.lg,
-        title: Row(
-          children: [
-            Container(
-              width: 32,
-              height: 32,
-              decoration: BoxDecoration(
-                color: c.brand,
-                borderRadius: BorderRadius.circular(AppRadius.sm),
-              ),
-              alignment: Alignment.center,
-              child: AppIcon(AppIconData.scale, size: 19, color: c.onBrand),
-            ),
-            const SizedBox(width: AppSpacing.md),
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text(
-                  l10n.appName,
-                  style: theme.textTheme.titleLarge?.copyWith(height: 1.1),
-                ),
-                Text(
-                  l10n.appDescription,
-                  style: theme.textTheme.labelSmall?.copyWith(
-                    color: c.textMuted,
-                    letterSpacing: 0.1,
-                    fontWeight: FontWeight.w500,
-                  ),
-                ),
-              ],
-            ),
-          ],
-        ),
-        actions: [
-          if (PlatformLlmBridge.instance.isSupported)
-            IconButton(
-              tooltip: 'Tanya Asisten Pasal (AI)',
-              icon: const Icon(Icons.auto_awesome),
-              onPressed: () {
-                final corpus = rules
-                    .map(
-                      (r) => RagDocument(
-                        id: r.id,
-                        title: r.title,
-                        body: r.summary,
-                        tags: [r.category.name],
-                      ),
-                    )
-                    .toList();
-                OfflineAssistantSheet.show(
-                  context,
-                  title: 'Asisten RuleBook (Offline)',
-                  systemHint: 'Kamu asisten regulasi dan SOP offline RuleBook.',
-                  corpus: corpus,
-                  suggestions: const ['Batas kecepatan jalan tol', 'SOP darurat'],
-                );
-              },
-            ),
-          if (PlatformMlBridge.instance.isSupported)
-            IconButton(
-              tooltip: 'Snap & Search (OCR)',
-              icon: const Icon(Icons.document_scanner_outlined),
-              onPressed: () async {
-                final rawText =
-                    await PlatformMlBridge.instance.scanAndRecognizeText();
-                if (rawText == null || rawText.trim().isEmpty || !mounted) {
-                  return;
-                }
-                final extracted = RuleOcrQueryExtractor.extractQuery(rawText);
-                if (extracted.isNotEmpty) _setQuery(extracted);
-              },
-            ),
-          IconButton(
-            tooltip: l10n.settingsAndPrivacy,
-            icon: AppIcon(AppIconData.settings, size: 22, color: c.textPrimary),
-            onPressed: () => context.push(AppRoutes.settings),
-          ),
-          const SizedBox(width: AppSpacing.xs),
-        ],
-      ),
+      backgroundColor: c.background,
       body: Column(
         children: [
-          Padding(
-            padding: const EdgeInsets.fromLTRB(
-                AppSpacing.lg, AppSpacing.sm, AppSpacing.lg, 0),
-            child: Column(
+          BrandedChromeHeader(
+            title: l10n.appName,
+            subtitle: l10n.appDescription,
+            brandColor: AppPalette.indigo800,
+            tone: ChromeTone.solidBrand,
+            trailing: Row(
+              mainAxisSize: MainAxisSize.min,
               children: [
-                _SearchField(
-                  controller: _searchController,
-                  onChanged: (v) {
-                    ref.read(searchQueryProvider.notifier).setQuery(v);
-                    setState(() {});
-                  },
-                  onClear: () => _setQuery(''),
-                ),
-                const SizedBox(height: AppSpacing.md),
-              ],
-            ),
-          ),
-          _QuickChips(
-            activeQuery: query,
-            onSelect: _setQuery,
-          ),
-          const SizedBox(height: AppSpacing.md),
-          // Gamifikasi: badge aturan dibaca.
-          Padding(
-            padding:
-                const EdgeInsets.symmetric(horizontal: AppSpacing.lg),
-            child: ReadBadge(total: rules.length),
-          ),
-          const SizedBox(height: AppSpacing.md),
-          _CategoryRail(
-            active: activeCategory,
-            onSelect: (cat) {
-              ref.read(selectedCategoryProvider.notifier).selectCategory(cat);
-            },
-          ),
-          const SizedBox(height: AppSpacing.md),
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: AppSpacing.lg),
-            child: Row(
-              children: [
-                Text(
-                  l10n.resultsCount(rules.length),
-                  style: theme.textTheme.labelMedium?.copyWith(
-                    color: c.textMuted,
-                  ).tabular,
-                ),
-                const Spacer(),
-                if (hasFilter)
-                  TextButton.icon(
-                    onPressed: _clearAll,
-                    style: TextButton.styleFrom(
-                      minimumSize: const Size(0, 44),
-                      padding: const EdgeInsets.symmetric(horizontal: AppSpacing.sm),
-                      visualDensity: VisualDensity.compact,
-                    ),
-                    icon: AppIcon(AppIconData.close, size: 14, color: c.brand),
-                    label: Text(l10n.resetFilters),
-                  ),
-              ],
-            ),
-          ),
-          const SizedBox(height: AppSpacing.xs),
-          Expanded(
-            child: rules.isEmpty
-                ? Padding(
-      // The shell nav bar floats over the body; keep the empty
-      // state clear of it (and of the keyboard).
-      padding: EdgeInsets.only(
-        bottom: AppScroll.shellNavContentHeight +
-            MediaQuery.paddingOf(context).bottom,
-      ),
-      child: AppEmptyState(
-                    icon: AppIconData.search,
-                    title: l10n.noRulesMatch,
-                    message: l10n.tryOtherKeywords,
-                    actionLabel: hasFilter ? l10n.resetFilters : null,
-                    onAction: hasFilter ? _clearAll : null,
-                  ),
-    )
-                : ListView.separated(
-                    padding: AppScroll.listPadding(context),
-                    itemCount: rules.length,
-                    separatorBuilder: (_, _) =>
-                        const SizedBox(height: AppSpacing.md),
-                    itemBuilder: (context, index) {
-                      final item = rules[index];
-                      return StaggerFadeIn(
-                        index: index,
-                        child: RuleCard(
-                          rule: item,
-                          onTap: () => context.push(AppRoutes.rule(item.id)),
-                        ),
+                if (PlatformLlmBridge.instance.isSupported) ...[
+                  HeaderCircleButton(
+                    icon: Icons.psychology_alt_outlined,
+                    tooltip: isId
+                        ? 'Tanya Asisten Pasal (Offline)'
+                        : 'Ask Rules Assistant (Offline)',
+                    iconColor: Colors.white,
+                    backgroundColor: Colors.white.withValues(alpha: 0.16),
+                    onTap: () {
+                      final corpus = rules
+                          .map(
+                            (r) => RagDocument(
+                              id: r.id,
+                              title: r.title,
+                              body: r.summary,
+                              tags: [r.category.name],
+                            ),
+                          )
+                          .toList();
+                      OfflineAssistantSheet.show(
+                        context,
+                        title: isId
+                            ? 'Asisten RuleBook (Offline)'
+                            : 'RuleBook Assistant (Offline)',
+                        systemHint: isId
+                            ? 'Kamu asisten regulasi dan SOP offline RuleBook.'
+                            : 'You are RuleBook offline regulations and SOP assistant.',
+                        corpus: corpus,
+                        suggestions: isId
+                            ? const ['Batas kecepatan jalan tol', 'SOP darurat']
+                            : const ['Highway speed limit', 'Emergency SOP'],
                       );
                     },
                   ),
+                  const SizedBox(width: 8),
+                ],
+                if (PlatformMlBridge.instance.isSupported) ...[
+                  HeaderCircleButton(
+                    icon: Icons.document_scanner_outlined,
+                    tooltip: isId ? 'Pindai & Cari (OCR)' : 'Snap & Search (OCR)',
+                    iconColor: Colors.white,
+                    backgroundColor: Colors.white.withValues(alpha: 0.16),
+                    onTap: () async {
+                      final rawText =
+                          await PlatformMlBridge.instance.scanAndRecognizeText();
+                      if (rawText == null || rawText.trim().isEmpty || !mounted) {
+                        return;
+                      }
+                      final extracted = RuleOcrQueryExtractor.extractQuery(rawText);
+                      if (extracted.isNotEmpty) _setQuery(extracted);
+                    },
+                  ),
+                  const SizedBox(width: 8),
+                ],
+                HeaderCircleButton(
+                  icon: Icons.settings_outlined,
+                  tooltip: l10n.settingsAndPrivacy,
+                  iconColor: Colors.white,
+                  backgroundColor: Colors.white.withValues(alpha: 0.16),
+                  onTap: () => context.push(AppRoutes.settings),
+                ),
+              ],
+            ),
+            searchBar: _SearchField(
+              controller: _searchController,
+              onChanged: (v) {
+                ref.read(searchQueryProvider.notifier).setQuery(v);
+                setState(() {});
+              },
+              onClear: () => _setQuery(''),
+            ),
+            filterBar: SingleFilterStrip(
+              labels: categoryLabels,
+              selectedIndex: selectedCatIndex < 0 ? 0 : selectedCatIndex,
+              style: FilterStripStyle.chips,
+              onDarkHeader: true,
+              activeColor: AppPalette.amber400,
+              activeTextColor: AppPalette.slate950,
+              onSelected: (index) {
+                final cat = RuleCategory.values[index];
+                ref.read(selectedCategoryProvider.notifier).selectCategory(cat);
+              },
+            ),
+          ),
+          Expanded(
+            child: RoundedContentSheet(
+              headerBackgroundColor: BrandedChromeHeader.resolveChromeColor(
+                AppPalette.indigo800,
+                theme.brightness == Brightness.dark,
+              ),
+              backgroundColor: c.background,
+              child: rules.isEmpty
+                  ? Padding(
+                      padding: EdgeInsets.only(
+                        bottom: AppScroll.shellNavContentHeight +
+                            MediaQuery.paddingOf(context).bottom,
+                      ),
+                      child: AppEmptyState(
+                        icon: AppIconData.search,
+                        title: l10n.noRulesMatch,
+                        message: l10n.tryOtherKeywords,
+                        actionLabel: hasFilter ? l10n.resetFilters : null,
+                        onAction: hasFilter ? _clearAll : null,
+                      ),
+                    )
+                  : ListView.separated(
+                      padding: AppScroll.listPadding(context),
+                      itemCount: rules.length + 1,
+                      separatorBuilder: (_, _) =>
+                          const SizedBox(height: AppSpacing.md),
+                      itemBuilder: (context, index) {
+                        if (index == 0) {
+                          return Column(
+                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            children: [
+                              ReadBadge(total: rules.length),
+                              const SizedBox(height: AppSpacing.sm),
+                              Row(
+                                children: [
+                                  Text(
+                                    l10n.resultsCount(rules.length),
+                                    style: theme.textTheme.labelMedium
+                                        ?.copyWith(color: c.textMuted)
+                                        .tabular,
+                                  ),
+                                  const Spacer(),
+                                  if (hasFilter)
+                                    TextButton.icon(
+                                      onPressed: _clearAll,
+                                      style: TextButton.styleFrom(
+                                        minimumSize: const Size(0, 40),
+                                        padding: const EdgeInsets.symmetric(
+                                          horizontal: AppSpacing.sm,
+                                        ),
+                                        visualDensity: VisualDensity.compact,
+                                      ),
+                                      icon: AppIcon(
+                                        AppIconData.close,
+                                        size: 14,
+                                        color: c.brand,
+                                      ),
+                                      label: Text(l10n.resetFilters),
+                                    ),
+                                ],
+                              ),
+                            ],
+                          );
+                        }
+                        final item = rules[index - 1];
+                        return StaggerFadeIn(
+                          index: index - 1,
+                          child: RuleCard(
+                            rule: item,
+                            onTap: () => context.push(AppRoutes.rule(item.id)),
+                          ),
+                        );
+                      },
+                    ),
+            ),
           ),
         ],
       ),
@@ -304,150 +303,3 @@ class _SearchField extends StatelessWidget {
   }
 }
 
-class _QuickChips extends StatelessWidget {
-  final String activeQuery;
-  final ValueChanged<String> onSelect;
-
-  const _QuickChips({required this.activeQuery, required this.onSelect});
-
-  static const _keywords = [
-    'Tilang',
-    'Lembur',
-    'Pesangon',
-    'UU PDP',
-    'K3',
-    'Garansi',
-    'Busway',
-    'Knalpot',
-  ];
-
-  @override
-  Widget build(BuildContext context) {
-    final c = AppColors.of(context);
-    return SizedBox(
-      height: 44,
-      child: ListView.separated(
-        padding: const EdgeInsets.symmetric(horizontal: AppSpacing.lg),
-        scrollDirection: Axis.horizontal,
-        itemCount: _keywords.length,
-        separatorBuilder: (_, _) => const SizedBox(width: AppSpacing.sm),
-        itemBuilder: (context, index) {
-          final kw = _keywords[index];
-          final selected = activeQuery.toLowerCase() == kw.toLowerCase();
-          return _SoftChip(
-            label: kw,
-            selected: selected,
-            onTap: () => onSelect(selected ? '' : kw),
-            selectedColor: c.brand,
-          );
-        },
-      ),
-    );
-  }
-}
-
-class _CategoryRail extends StatelessWidget {
-  final RuleCategory active;
-  final ValueChanged<RuleCategory> onSelect;
-
-  const _CategoryRail({required this.active, required this.onSelect});
-
-  @override
-  Widget build(BuildContext context) {
-    final c = AppColors.of(context);
-    final l10n = AppLocalizations.of(context)!;
-    return SizedBox(
-      height: 44,
-      child: ListView.separated(
-        padding: const EdgeInsets.symmetric(horizontal: AppSpacing.lg),
-        scrollDirection: Axis.horizontal,
-        itemCount: RuleCategory.values.length,
-        separatorBuilder: (_, _) => const SizedBox(width: AppSpacing.sm),
-        itemBuilder: (context, index) {
-          final cat = RuleCategory.values[index];
-          final selected = active == cat;
-          final accent = cat.accent(c);
-          return _SoftChip(
-            label: cat.localizedShortLabel(l10n),
-            icon: cat.icon,
-            iconColor: selected ? c.onBrand : accent,
-            selected: selected,
-            onTap: () => onSelect(cat),
-            selectedColor: cat == RuleCategory.all ? c.brand : accent,
-          );
-        },
-      ),
-    );
-  }
-}
-
-/// One chip primitive for both quick keywords and categories.
-class _SoftChip extends StatelessWidget {
-  final String label;
-  final AppIconData? icon;
-  final Color? iconColor;
-  final bool selected;
-  final VoidCallback onTap;
-  final Color selectedColor;
-
-  const _SoftChip({
-    required this.label,
-    required this.selected,
-    required this.onTap,
-    required this.selectedColor,
-    this.icon,
-    this.iconColor,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final c = AppColors.of(context);
-    return SizedBox(
-      height: 44,
-      child: PressScale(
-        onTap: onTap,
-        child: Center(
-          child: SizedBox(
-            height: 34,
-            child: DecoratedBox(
-              decoration: BoxDecoration(
-                color: selected ? selectedColor : c.surface,
-                borderRadius: BorderRadius.circular(AppRadius.lg),
-                border: Border.all(
-                  color: selected
-                      ? selectedColor
-                      : AppColors.hairlineBorder(context),
-                ),
-              ),
-              child: Padding(
-                padding: const EdgeInsets.symmetric(horizontal: AppSpacing.md),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    if (icon != null) ...[
-                      AppIcon(
-                        icon!,
-                        size: 14,
-                        color: iconColor ?? (selected ? c.onBrand : c.textMuted),
-                        strokeWidth: 1.9,
-                      ),
-                      const SizedBox(width: 6),
-                    ],
-                    Text(
-                      label,
-                      style: TextStyle(
-                        fontSize: 12.5,
-                        fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
-                        color: selected ? c.onBrand : c.textSecondary,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-}

@@ -73,6 +73,7 @@ class AppTheme {
 
     return ThemeData(
       useMaterial3: true,
+      fontFamily: 'PlusJakartaSans',
       brightness: brightness,
       colorScheme: scheme,
       scaffoldBackgroundColor: c.background,
@@ -81,18 +82,18 @@ class AppTheme {
       textTheme: textTheme,
       extensions: <ThemeExtension<dynamic>>[c],
       appBarTheme: AppBarTheme(
-        backgroundColor: c.background,
+        backgroundColor:
+            isDark ? const Color(0xFF282278) : AppPalette.indigo800,
         surfaceTintColor: Colors.transparent,
-        foregroundColor: c.textPrimary,
+        foregroundColor: Colors.white,
         elevation: 0,
         scrolledUnderElevation: 0,
         centerTitle: false,
         titleSpacing: AppSpacing.lg,
-        systemOverlayStyle: isDark
-            ? SystemUiOverlayStyle.light
-            : SystemUiOverlayStyle.dark,
-        titleTextStyle: textTheme.titleLarge,
-        iconTheme: IconThemeData(color: c.textPrimary, size: 22),
+        systemOverlayStyle: SystemUiOverlayStyle.light,
+        titleTextStyle: textTheme.titleLarge?.copyWith(color: Colors.white),
+        iconTheme: const IconThemeData(color: Colors.white, size: 22),
+        actionsIconTheme: const IconThemeData(color: Colors.white, size: 22),
       ),
       cardTheme: CardThemeData(
         color: c.surface,

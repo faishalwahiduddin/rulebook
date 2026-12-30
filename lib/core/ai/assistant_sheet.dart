@@ -114,7 +114,7 @@ class _OfflineAssistantSheetState extends State<OfflineAssistantSheet> {
           children: [
             Row(
               children: [
-                const Icon(Icons.auto_awesome, size: 20),
+                const Icon(Icons.psychology_alt_outlined, size: 20),
                 const SizedBox(width: 8),
                 Expanded(
                   child: Text(
@@ -150,7 +150,9 @@ class _OfflineAssistantSheetState extends State<OfflineAssistantSheet> {
               child: _messages.isEmpty
                   ? Center(
                       child: Text(
-                        "Tanyakan apa saja secara offline.",
+                        Localizations.localeOf(context).languageCode == 'id'
+                            ? 'Tanyakan apa saja secara offline.'
+                            : 'Ask anything offline.',
                         style: theme.textTheme.bodyMedium,
                       ),
                     )
