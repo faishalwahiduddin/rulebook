@@ -32,7 +32,7 @@
 ```bash
 flutter run -d chrome                                       # Dev server (web)
 flutter test                                                # Run all tests
-flutter analyze                                             # Seluruh app, sebelum rilis. Per perubahan: flutter analyze <path yang diubah>
+flutter analyze                                             # Seluruh app, sebelum rilis. Per perubahan: ./scripts/check-changed.sh (atau flutter analyze <path yang diubah>)
 flutter build web --release                                 # Production web build
 flutter build apk --release                                 # Android APK
 flutter build appbundle --release                           # Android App Bundle (Play Store)
